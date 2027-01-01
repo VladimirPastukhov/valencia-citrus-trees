@@ -10,11 +10,17 @@
 <style>
 html,body,#map{height:100%;margin:0}
 #map{font:14px/1.4 system-ui,sans-serif}
-.key{background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
+.key{max-width:180px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
 .leaflet-popup-content{font-size:14px;line-height:1.45}
 .count{box-sizing:border-box;display:grid;place-items:center;border:2px solid #fff;border-radius:50%;
   background:#b8430f;color:#fff;font-weight:650;font-variant-numeric:tabular-nums;box-shadow:0 1px 4px #0006}
 .count:hover{background:#8f320a}
+.leaflet-bar button{display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:4px;background:#fff;color:#2b2a27;cursor:pointer}
+.leaflet-bar button:hover{background:#f1efea}
+.leaflet-bar button.on{color:#1663c7}
+.leaflet-bar button.busy svg{animation:busy 1s ease-in-out infinite alternate}
+@keyframes busy{to{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.leaflet-bar button.busy svg{animation:none;opacity:.5}}
 </style>
 </head>
 <body>
@@ -30,6 +36,45 @@ key.onAdd = () => { key.el = L.DomUtil.create('div', 'key'); key.el.textContent 
 key.addTo(map);
 const checked = L.DomUtil.create('div');
 function showChecked(day) { checked.textContent = 'Synced ' + day; }
+
+// My position: asked for on the first press, shown by itself on later visits if allowed.
+const me = {dot: null, area: null, started: false, follow: false};
+const note = L.DomUtil.create('div');
+note.setAttribute('role', 'status');
+const locate = L.control({position: 'topleft'});
+locate.onAdd = () => {
+  const bar = L.DomUtil.create('div', 'leaflet-bar'), b = me.button = L.DomUtil.create('button', '', bar);
+  b.type = 'button'; b.title = 'Go to my position'; b.setAttribute('aria-label', b.title);
+  b.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="5.5"/><circle cx="10" cy="10" r="1.6" fill="currentColor"/><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3"/></svg>';
+  L.DomEvent.disableClickPropagation(bar);
+  b.onclick = () => { note.textContent = ''; if (me.dot) goToMe(); else { me.follow = true; startLocating(); } };
+  return bar;
+};
+locate.addTo(map);
+function goToMe() { map.setView(me.dot.getLatLng(), Math.max(map.getZoom(), 17)); }
+function startLocating() {
+  me.button.classList.add('busy');
+  if (!me.started) { me.started = true; map.locate({watch: true, enableHighAccuracy: true, maximumAge: 10000}); }
+}
+map.on('locationfound', e => {
+  if (!me.dot) {
+    me.area = L.circle(e.latlng, {radius: e.accuracy, stroke: false, fillColor: '#1663c7', fillOpacity: .14, interactive: false}).addTo(map);
+    me.dot = L.circleMarker(e.latlng, {radius: 8, color: '#fff', weight: 3, fillColor: '#1663c7', fillOpacity: 1}).bindTooltip('You are here').addTo(map);
+  }
+  me.area.setLatLng(e.latlng).setRadius(e.accuracy);
+  me.dot.setLatLng(e.latlng);
+  me.button.classList.remove('busy'); me.button.classList.add('on');
+  note.textContent = '';
+  if (me.follow) { me.follow = false; goToMe(); }
+});
+map.on('locationerror', e => {
+  me.button.classList.remove('busy');
+  if (me.dot) return;  // keep the last known position
+  map.stopLocate(); me.started = false;
+  if (me.follow) note.textContent = e.code === 1 ? 'Location is blocked for this page in your browser.' : 'Your position could not be found. Try again.';
+  me.follow = false;
+});
+navigator.permissions?.query({name: 'geolocation'}).then(p => { if (p.state === 'granted') startLocating(); }).catch(() => {});
 
 const SINGLE_ZOOM = 17;  // from here on every tree is drawn on its own
 const GROUP_PX = 70;     // below it, trees closer than this share one number
@@ -133,7 +178,7 @@ async function showTrees(b64) {
     draw();
 
     key.el.textContent = d.n.toLocaleString('en') + ' citrus trees';
-    key.el.append(checked);
+    key.el.append(checked, note);
     performance.mark('trees-ready');
   } catch (err) {
     console.error(err);
