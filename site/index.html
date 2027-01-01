@@ -10,7 +10,12 @@
 <style>
 html,body,#map{height:100%;margin:0}
 #map{font:14px/1.4 system-ui,sans-serif}
-.key{max-width:180px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
+.key{max-width:210px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
+.key .total{font-weight:600}
+.key label{display:flex;align-items:center;gap:7px;padding:2px 0;cursor:pointer}
+.key input{margin:0;accent-color:#2f6b3a}
+.key i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 2px #3c7f46}
+.key span{margin-left:auto;padding-left:12px;color:#5b5750;font-variant-numeric:tabular-nums}
 .leaflet-popup-content{font-size:14px;line-height:1.45}
 .from{margin-top:6px;font-size:12px;color:#5b5750}
 .count{box-sizing:border-box;display:grid;place-items:center;border:2px solid #fff;border-radius:50%;
@@ -84,9 +89,16 @@ const GROUP_PX = 70;     // below it, trees closer than this share one number
 const picture = fruit => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40">
 <path d="M18 22v16M18 30l-6-6M18 29l6-5" stroke="#5f4630" stroke-width="2.6" stroke-linecap="round" fill="none"/>
 <path d="M8 27a7 7 0 0 1-3-12 8 8 0 0 1 7-10 8 8 0 0 1 13 0 8 8 0 0 1 6 10 7 7 0 0 1-3 12c-4 2-7 0-10 0s-6 2-10 0z" fill="#3c7f46" stroke="#fff" stroke-width="1.5"/>
-<g fill="${fruit}"><circle cx="11" cy="13" r="2.3"/><circle cx="19" cy="8" r="2.3"/><circle cx="26" cy="15" r="2.3"/><circle cx="17" cy="18" r="2.3"/><circle cx="9" cy="21" r="2.3"/><circle cx="25" cy="23" r="2.3"/></g></svg>`);
-const PICTURES = {orange: picture('#ff9a2e'), lemon: picture('#ffe24a'), lime: picture('#b9e04c')};
-const fruitOf = latin => /limon|medica|maxima/i.test(latin) ? 'lemon' : /aurantifolia/i.test(latin) ? 'lime' : 'orange';
+<g fill="${fruit}"><circle cx="11" cy="13" r="3.1"/><circle cx="19" cy="8" r="3.1"/><circle cx="26" cy="15" r="3.1"/><circle cx="17" cy="18" r="3.1"/><circle cx="9" cy="21" r="3.1"/><circle cx="25" cy="23" r="3.1"/></g></svg>`);
+const KINDS = [
+  {name: 'Bitter oranges', match: /^citrus aurantium/i, color: '#ff8c00', on: true},
+  {name: 'Lemons', match: /limon|medica|maxima/i, color: '#fff01f'},
+  {name: 'Limes', match: /aurantifolia/i, color: '#9be81c'},
+  {name: 'Mandarins', match: /reticulata|reshnii/i, color: '#ff5233'},
+  {name: 'Other citrus', match: /./, color: '#ffc4a3'}
+];
+KINDS.forEach(k => { k.picture = picture(k.color); });
+const kindOf = latin => KINDS.findIndex(k => k.match.test(latin));
 
 async function showTrees(b64) {
   try {
@@ -107,11 +119,14 @@ async function showTrees(b64) {
     const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n), older = buf.subarray(p + d.n, p + 2 * d.n);
 
     // x, y are pixels at zoom 0. Each zoom level is grouped from the one below it.
-    const levels = {};
-    levels[SINGLE_ZOOM] = Array.from({length: d.n}, (_, i) => {
+    const sorts = d.species.map(([latin]) => kindOf(latin));
+    const all = Array.from({length: d.n}, (_, i) => {
       const {x, y} = map.project([lat[i] / d.scale, lon[i] / d.scale], 0);
       return {x, y, n: 1, tree: i, x0: x, x1: x, y0: y, y1: y};
     });
+    let levels;
+    const group = () => {
+    levels = {[SINGLE_ZOOM]: all.filter(t => KINDS[sorts[kind[t.tree]]].on)};
     for (let z = SINGLE_ZOOM - 1; z >= map.getMinZoom(); z--) {
       const size = GROUP_PX / 2 ** z, cells = new Map(), out = [], used = new Set();
       const cellKey = (cx, cy) => cx * 1e7 + cy;
@@ -134,6 +149,8 @@ async function showTrees(b64) {
       }
       levels[z] = out;
     }
+    };
+    group();
 
     const popup = i => {
       const [latin, name] = d.species[kind[i]], box = document.createElement('div');
@@ -154,9 +171,9 @@ async function showTrees(b64) {
       return box;
     };
     const treeMarker = (t, z) => {
-      const w = z < 18 ? 24 : z === 18 ? 31 : 42, h = w * 40 / 36, [latin, name] = d.species[kind[t.tree]];
+      const w = z < 18 ? 29 : z === 18 ? 37 : 50, h = w * 40 / 36, [latin, name] = d.species[kind[t.tree]];
       return L.marker(map.unproject([t.x, t.y], 0), {alt: name || latin,
-        icon: L.icon({iconUrl: PICTURES[fruitOf(latin)], iconSize: [w, h], iconAnchor: [w / 2, h * .96], popupAnchor: [0, -h * .9]})
+        icon: L.icon({iconUrl: KINDS[kindOf(latin)].picture, iconSize: [w, h], iconAnchor: [w / 2, h * .96], popupAnchor: [0, -h * .9]})
       }).bindPopup(() => popup(t.tree));
     };
     const countMarker = t => {
@@ -186,10 +203,25 @@ async function showTrees(b64) {
     map.on('moveend', draw);
     draw();
 
-    key.el.textContent = d.n.toLocaleString('en') + ' citrus trees';
-    const split = document.createElement('div');
-    split.textContent = `${d.current.toLocaleString('en')} current, ${(d.n - d.current).toLocaleString('en')} from older data`;
-    key.el.append(split, checked, note);
+    const counts = KINDS.map(() => 0), total = document.createElement('div');
+    for (let i = 0; i < d.n; i++) counts[sorts[kind[i]]]++;
+    const say = () => { total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees shown'; };
+    key.el.textContent = '';
+    key.el.append(total);
+    total.className = 'total';
+    total.setAttribute('role', 'status');
+    KINDS.forEach((k, i) => {
+      if (!counts[i]) return;
+      const row = key.el.appendChild(document.createElement('label')), box = document.createElement('input'), dot = document.createElement('i');
+      box.type = 'checkbox'; box.checked = !!k.on; dot.style.background = k.color;
+      const number = document.createElement('span');
+      number.textContent = counts[i].toLocaleString('en');
+      row.append(box, dot, k.name, number);
+      box.onchange = () => { k.on = box.checked; group(); shownZoom = null; draw(); say(); };
+    });
+    say();
+    L.DomEvent.disableClickPropagation(key.el);
+    key.el.append(checked, note);
     performance.mark('trees-ready');
   } catch (err) {
     console.error(err);
