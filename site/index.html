@@ -79,12 +79,11 @@ navigator.permissions?.query({name: 'geolocation'}).then(p => { if (p.state === 
 const SINGLE_ZOOM = 17;  // from here on every tree is drawn on its own
 const GROUP_PX = 70;     // below it, trees closer than this share one number
 
-// A clipped street tree in a square planter, with fruit in the species' colour.
-const picture = fruit => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40">
-<path d="M16 22v13" stroke="#7a5a3c" stroke-width="3"/><path d="M9 33h14l-2 6H11z" fill="#c9744a"/>
-<rect x="3" y="2" width="26" height="24" rx="10" fill="#2f7d4f" stroke="#fff" stroke-width="1.5"/>
-<path d="M7 12q1-6 8-6" fill="none" stroke="#69b183" stroke-width="2" stroke-linecap="round"/>
-<g fill="${fruit}"><circle cx="11" cy="15" r="2.9"/><circle cx="20" cy="10" r="2.9"/><circle cx="21" cy="19" r="2.9"/></g></svg>`);
+// A bushy tree with fruit in the species' colour.
+const picture = fruit => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40">
+<path d="M18 22v16M18 30l-6-6M18 29l6-5" stroke="#5f4630" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M8 27a7 7 0 0 1-3-12 8 8 0 0 1 7-10 8 8 0 0 1 13 0 8 8 0 0 1 6 10 7 7 0 0 1-3 12c-4 2-7 0-10 0s-6 2-10 0z" fill="#3c7f46" stroke="#fff" stroke-width="1.5"/>
+<g fill="${fruit}"><circle cx="11" cy="13" r="2.3"/><circle cx="19" cy="8" r="2.3"/><circle cx="26" cy="15" r="2.3"/><circle cx="17" cy="18" r="2.3"/><circle cx="9" cy="21" r="2.3"/><circle cx="25" cy="23" r="2.3"/></g></svg>`);
 const PICTURES = {orange: picture('#ff9a2e'), lemon: picture('#ffe24a'), lime: picture('#b9e04c')};
 const fruitOf = latin => /limon|medica|maxima/i.test(latin) ? 'lemon' : /aurantifolia/i.test(latin) ? 'lime' : 'orange';
 
@@ -145,9 +144,9 @@ async function showTrees(b64) {
       return box;
     };
     const treeMarker = (t, z) => {
-      const w = z < 18 ? 22 : z === 18 ? 28 : 38, h = w * 1.25, [latin, name] = d.species[kind[t.tree]];
+      const w = z < 18 ? 24 : z === 18 ? 31 : 42, h = w * 40 / 36, [latin, name] = d.species[kind[t.tree]];
       return L.marker(map.unproject([t.x, t.y], 0), {alt: name || latin,
-        icon: L.icon({iconUrl: PICTURES[fruitOf(latin)], iconSize: [w, h], iconAnchor: [w / 2, h * .94], popupAnchor: [0, -h * .9]})
+        icon: L.icon({iconUrl: PICTURES[fruitOf(latin)], iconSize: [w, h], iconAnchor: [w / 2, h * .96], popupAnchor: [0, -h * .9]})
       }).bindPopup(() => popup(t.tree));
     };
     const countMarker = t => {
