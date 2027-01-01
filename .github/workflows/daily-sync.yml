@@ -1,0 +1,37 @@
+name: Daily tree sync
+on:
+  schedule:
+    - cron: '17 4 * * *'   # every day, 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      # If the city's server fails or returns bad data, the job stops here
+      # and the published map stays as it was.
+      - run: python3 build_data.py
+      # The daily commit also stops GitHub pausing the schedule after 60 quiet days.
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site
+          git diff --cached --quiet || { git commit -m 'Sync trees with city inventory' && git push; }
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

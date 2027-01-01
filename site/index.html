@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every Tree in Valencia</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://www.ign.es">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+html,body,#map{height:100%;margin:0}
+#map{background:#e9ecec;font:14px/1.4 system-ui,sans-serif}
+.key{background:#fff;color:#26322f;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.leaflet-popup-content{font-size:14px;line-height:1.45}
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="leaflet.js"></script>
+<script>
+const COLORS = ['#3b7dd8', '#16835b', '#d9731a', '#7b4bb3', '#6b7280'];
+const map = L.map('map', {maxZoom: 19, minZoom: 10}).setView([39.469, -0.376], 13);
+L.tileLayer('https://www.ign.es/wmts/ign-base?service=WMTS&request=GetTile&version=1.0.0&layer=IGNBase-gris&style=default&format=image/jpeg&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}', {maxZoom: 19,
+  attribution: 'Map: <a href="https://www.ign.es">IGN España</a>, CC BY 4.0 | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, duplicates and empty spots removed'
+}).addTo(map);
+const key = L.control({position: 'bottomleft'});
+key.onAdd = () => { key.el = L.DomUtil.create('div', 'key'); key.el.textContent = 'Loading trees…'; return key.el; };
+key.addTo(map);
+
+const checked = L.DomUtil.create('div');
+function showChecked(day) { checked.textContent = 'Synced ' + day; }
+
+const radius = z => z < 13 ? .8 : z < 14 ? 1.1 : z < 15 ? 1.6 : z < 16 ? 2.3 : z < 17 ? 3.2 : z < 18 ? 5 : 7;
+
+async function showTrees(b64) {
+  try {
+    const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+    const buf = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+    const headLen = new DataView(buf.buffer).getUint32(0, true);
+    const d = JSON.parse(new TextDecoder().decode(buf.subarray(4, 4 + headLen)));
+    let p = 4 + headLen;
+    const column = () => {
+      const out = new Int32Array(d.n);
+      for (let i = 0, prev = 0; i < d.n; i++) {
+        let v = 0, shift = 0, b;
+        do { b = buf[p++]; v |= (b & 127) << shift; shift += 7; } while (b > 127);
+        out[i] = prev += v & 1 ? -((v + 1) >>> 1) : v >>> 1;
+      }
+      return out;
+    };
+    const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n);
+
+    // World position in 0..1, plus runs of neighbouring trees with their bounds.
+    const X = new Float64Array(d.n), Y = new Float64Array(d.n), runs = [];
+    for (let i = 0, last; i < d.n; i++) {
+      const s = Math.sin(lat[i] / d.scale * Math.PI / 180);
+      const x = X[i] = lon[i] / d.scale / 360 + .5;
+      const y = Y[i] = .5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI);
+      const id = Math.floor(y * 32768) * 32768 + Math.floor(x * 32768);
+      let r = runs[runs.length - 1];
+      if (id !== last) { runs.push(r = {from: i, x0: x, x1: x, y0: y, y1: y}); last = id; }
+      r.to = i + 1;
+      r.x0 = Math.min(r.x0, x); r.x1 = Math.max(r.x1, x); r.y0 = Math.min(r.y0, y); r.y1 = Math.max(r.y1, y);
+    }
+
+    const Trees = L.GridLayer.extend({
+      createTile({x: tx, y: ty, z}) {
+        const c = document.createElement('canvas'), dpr = Math.min(devicePixelRatio || 1, 2);
+        c.width = c.height = 256 * dpr;
+        const g = c.getContext('2d'), size = 256 * 2 ** z, r = radius(z), pad = r / size;
+        const x0 = tx / 2 ** z - pad, x1 = (tx + 1) / 2 ** z + pad, y0 = ty / 2 ** z - pad, y1 = (ty + 1) / 2 ** z + pad;
+        const paths = COLORS.map(() => new Path2D());
+        for (const run of runs) {
+          if (run.x1 < x0 || run.x0 > x1 || run.y1 < y0 || run.y0 > y1) continue;
+          for (let i = run.from; i < run.to; i++) {
+            if (X[i] < x0 || X[i] > x1 || Y[i] < y0 || Y[i] > y1) continue;
+            const px = X[i] * size - tx * 256, py = Y[i] * size - ty * 256, path = paths[d.species[kind[i]][2]];
+            if (r < 2) path.rect(px - r, py - r, 2 * r, 2 * r);
+            else { path.moveTo(px + r, py); path.arc(px, py, r, 0, 7); }
+          }
+        }
+        g.scale(dpr, dpr);
+        g.globalAlpha = .85;
+        paths.forEach((path, k) => { g.fillStyle = COLORS[k]; g.fill(path); });
+        return c;
+      }
+    });
+    new Trees({maxZoom: 19, zIndex: 2, updateWhenZooming: false}).addTo(map);
+
+    map.on('click', e => {
+      const z = map.getZoom(), size = 256 * 2 ** z, at = map.project(e.latlng, z);
+      let best = -1, bestD = (Math.max(radius(z), 4) + 6) ** 2;
+      for (let i = 0; i < d.n; i++) {
+        const q = (X[i] * size - at.x) ** 2 + (Y[i] * size - at.y) ** 2;
+        if (q < bestD) { bestD = q; best = i; }
+      }
+      if (best < 0) return;
+      const [latin, name, group] = d.species[kind[best]], box = document.createElement('div');
+      const line = (tag, text) => { if (text) box.appendChild(document.createElement(tag)).textContent = text; };
+      line('strong', name || latin || 'Unknown species');
+      if (name && latin) { line('br', ' '); line('em', latin); }
+      line('div', [d.groups[group], d.heights[height[best]]].filter(Boolean).join(', '));
+      line('div', d.streets[street[best]]);
+      L.popup().setLatLng([lat[best] / d.scale, lon[best] / d.scale]).setContent(box).openOn(map);
+    });
+
+    key.el.textContent = '';
+    key.el.append(d.n.toLocaleString('en') + ' trees');
+    d.groups.forEach((name, k) => {
+      const row = key.el.appendChild(document.createElement('div')), dot = row.appendChild(document.createElement('i'));
+      dot.style.background = COLORS[k];
+      row.append(name);
+    });
+    key.el.append(checked);
+    performance.mark('trees-ready');
+  } catch (err) {
+    console.error(err);
+    key.el.textContent = 'The trees could not be loaded.';
+  }
+}
+</script>
+<script src="trees.js" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
+<script src="checked.js" async></script>
+</body>
+</html>
