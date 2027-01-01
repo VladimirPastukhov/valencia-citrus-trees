@@ -53,15 +53,33 @@ for f in unique.values():
     name = clean(a['nom_botanico'])
     if not name.lower().startswith(CITRUS): continue
     common[name][clean(a['nom_comu_c'])] += 1
-    trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura'])))
+    trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura']), 0))
+current = len(trees)
+
+# The city's feed leaves out most parks and gardens. older_citrus.json is a fixed list from an
+# earlier city release; an entry gives way to a current citrus within 5 m,
+# or to any other current entry within 2 m (neighbouring trees can stand 5 m apart).
+def metres(lat, lon): return lat * 111132, lon * 111320 * math.cos(math.radians(39.47))
+spots = collections.defaultdict(list)
+for f in unique.values():
+    y, x = metres(f['geometry']['y'], f['geometry']['x'])
+    reach = 5 if clean(f['attributes']['nom_botanico']).lower().startswith(CITRUS) else 2
+    spots[int(y // 5), int(x // 5)].append((y, x, reach))
+for lat, lon, name, usual, place in json.loads((pathlib.Path(__file__).parent / 'older_citrus.json').read_text())['trees']:
+    y, x = metres(lat, lon)
+    if any(math.dist((y, x), s[:2]) <= s[2] for i in (-1, 0, 1) for j in (-1, 0, 1)
+           for s in spots.get((int(y // 5) + i, int(x // 5) + j), ())): continue
+    common[name][usual] += 1
+    trees.append((lat, lon, name, place, 0, 1))
 trees.sort(key=lambda t: (cell(t[0], t[1]), t[3], t[0]))
 species = sorted(common, key=lambda n: -sum(common[n].values()))
 streets = list(dict.fromkeys(t[3] for t in trees))
 si, ti = {n: i for i, n in enumerate(species)}, {n: i for i, n in enumerate(streets)}
 body = b''.join(map(bytes, [
     zigzag(round(t[0] * SCALE) for t in trees), zigzag(round(t[1] * SCALE) for t in trees),
-    zigzag(si[t[2]] for t in trees), zigzag(ti[t[3]] for t in trees), bytearray(t[4] for t in trees)]))
-head = json.dumps({'n': len(trees), 'scale': SCALE, 'heights': HEIGHTS, 'streets': streets,
+    zigzag(si[t[2]] for t in trees), zigzag(ti[t[3]] for t in trees), bytearray(t[4] for t in trees),
+    bytearray(t[5] for t in trees)]))
+head = json.dumps({'n': len(trees), 'current': current, 'scale': SCALE, 'heights': HEIGHTS, 'streets': streets,
     'species': [[n, common[n].most_common(1)[0][0]] for n in species]},
     ensure_ascii=False, separators=(',', ':')).encode()
 packed = gzip.compress(len(head).to_bytes(4, 'little') + head + body, 9, mtime=0)
@@ -92,5 +110,5 @@ stamped = re.sub(r'trees\.js(\?v=\w+)?"', f'trees.js?v={hashlib.sha256(text.enco
 if stamped != html: write(page_file, stamped)
 today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 write(site / 'checked.js', f'showChecked("{today}")')
-print(f'{total} rows, {len(unique)} distinct, {len(trees)} citrus trees (was {before}), {len(species)} species, '
+print(f'{total} rows, {len(unique)} distinct, {len(trees)} citrus trees ({current} current, {len(trees) - current} older; was {before}), {len(species)} species, '
       f'{"updated" if changed else "no changes"}')

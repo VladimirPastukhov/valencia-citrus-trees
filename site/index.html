@@ -12,6 +12,7 @@ html,body,#map{height:100%;margin:0}
 #map{font:14px/1.4 system-ui,sans-serif}
 .key{max-width:180px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
 .leaflet-popup-content{font-size:14px;line-height:1.45}
+.from{margin-top:6px;font-size:12px;color:#5b5750}
 .count{box-sizing:border-box;display:grid;place-items:center;border:2px solid #fff;border-radius:50%;
   background:#b8430f;color:#fff;font-weight:650;font-variant-numeric:tabular-nums;box-shadow:0 1px 4px #0006}
 .count:hover{background:#8f320a}
@@ -29,7 +30,7 @@ html,body,#map{height:100%;margin:0}
 <script>
 const map = L.map('map', {maxZoom: 19, minZoom: 11}).setView([39.469, -0.376], 14);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, citrus only, duplicates removed'
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, citrus only, duplicates removed; older park trees via <a href="https://www.uv.es/dataenhance/datasets/2526020016.html">Universitat de València</a>'
 }).addTo(map);
 const key = L.control({position: 'topright'});
 key.onAdd = () => { key.el = L.DomUtil.create('div', 'key'); key.el.textContent = 'Loading trees…'; return key.el; };
@@ -103,7 +104,7 @@ async function showTrees(b64) {
       }
       return out;
     };
-    const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n);
+    const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n), older = buf.subarray(p + d.n, p + 2 * d.n);
 
     // x, y are pixels at zoom 0. Each zoom level is grouped from the one below it.
     const levels = {};
@@ -141,6 +142,12 @@ async function showTrees(b64) {
       if (name && latin !== name) { box.appendChild(document.createElement('br')); line('em', latin); }
       line('div', d.heights[height[i]]);
       line('div', d.streets[street[i]]);
+      if (older[i]) {
+        const from = box.appendChild(document.createElement('div')), a = document.createElement('a');
+        from.className = 'from'; a.textContent = 'Universitat de València'; a.target = '_blank'; a.rel = 'noopener';
+        a.href = 'https://www.uv.es/dataenhance/datasets/2526020016.html';
+        from.append('Older city data, published April 2026 by ', a, '. Not in the current inventory.');
+      }
       return box;
     };
     const treeMarker = (t, z) => {
@@ -177,7 +184,9 @@ async function showTrees(b64) {
     draw();
 
     key.el.textContent = d.n.toLocaleString('en') + ' citrus trees';
-    key.el.append(checked, note);
+    const split = document.createElement('div');
+    split.textContent = `${d.current.toLocaleString('en')} current, ${(d.n - d.current).toLocaleString('en')} from older data`;
+    key.el.append(split, checked, note);
     performance.mark('trees-ready');
   } catch (err) {
     console.error(err);
@@ -185,7 +194,7 @@ async function showTrees(b64) {
   }
 }
 </script>
-<script src="trees.js?v=0092f675f9" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
+<script src="trees.js?v=9dd1f24dc3" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
 <script src="checked.js" async></script>
 </body>
 </html>
