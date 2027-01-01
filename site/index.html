@@ -11,7 +11,8 @@
 html,body,#map{height:100%;margin:0}
 #map{font:14px/1.4 system-ui,sans-serif}
 .key{max-width:210px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
-.key .total{font-weight:600}
+.key summary{cursor:pointer;font-weight:600}
+.key details[open] summary{margin-bottom:5px}
 .key label{display:flex;align-items:center;gap:7px;padding:2px 0;cursor:pointer}
 .key input{margin:0;accent-color:#2f6b3a}
 .key i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 2px #3c7f46}
@@ -91,13 +92,13 @@ const picture = fruit => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns=
 <path d="M8 27a7 7 0 0 1-3-12 8 8 0 0 1 7-10 8 8 0 0 1 13 0 8 8 0 0 1 6 10 7 7 0 0 1-3 12c-4 2-7 0-10 0s-6 2-10 0z" fill="#3c7f46" stroke="#fff" stroke-width="1.5"/>
 <g fill="${fruit}"><circle cx="11" cy="13" r="3.1"/><circle cx="19" cy="8" r="3.1"/><circle cx="26" cy="15" r="3.1"/><circle cx="17" cy="18" r="3.1"/><circle cx="9" cy="21" r="3.1"/><circle cx="25" cy="23" r="3.1"/></g></svg>`);
 const KINDS = [
-  {name: 'Bitter oranges', match: /^citrus aurantium/i, color: '#ff8c00', on: true},
+  {name: 'Bitter oranges', match: /^citrus aurantium/i, color: '#ff8c00'},
   {name: 'Lemons', match: /limon|medica|maxima/i, color: '#fff01f'},
   {name: 'Limes', match: /aurantifolia/i, color: '#9be81c'},
   {name: 'Mandarins', match: /reticulata|reshnii/i, color: '#ff5233'},
   {name: 'Other citrus', match: /./, color: '#ffc4a3'}
 ];
-KINDS.forEach(k => { k.picture = picture(k.color); });
+KINDS.forEach(k => { k.picture = picture(k.color); k.on = true; });
 const kindOf = latin => KINDS.findIndex(k => k.match.test(latin));
 
 async function showTrees(b64) {
@@ -203,16 +204,17 @@ async function showTrees(b64) {
     map.on('moveend', draw);
     draw();
 
-    const counts = KINDS.map(() => 0), total = document.createElement('div');
+    const counts = KINDS.map(() => 0), total = document.createElement('span');
+    const filter = document.createElement('details'), head = filter.appendChild(document.createElement('summary'));
     for (let i = 0; i < d.n; i++) counts[sorts[kind[i]]]++;
-    const say = () => { total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees shown'; };
+    const say = () => { total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees'; };
     key.el.textContent = '';
-    key.el.append(total);
-    total.className = 'total';
+    head.append('Filter', total);
+    key.el.append(filter);
     total.setAttribute('role', 'status');
     KINDS.forEach((k, i) => {
       if (!counts[i]) return;
-      const row = key.el.appendChild(document.createElement('label')), box = document.createElement('input'), dot = document.createElement('i');
+      const row = filter.appendChild(document.createElement('label')), box = document.createElement('input'), dot = document.createElement('i');
       box.type = 'checkbox'; box.checked = !!k.on; dot.style.background = k.color;
       const number = document.createElement('span');
       number.textContent = counts[i].toLocaleString('en');
@@ -221,7 +223,8 @@ async function showTrees(b64) {
     });
     say();
     L.DomEvent.disableClickPropagation(key.el);
-    key.el.append(checked, note);
+    filter.append(checked);
+    key.el.append(note);
     performance.mark('trees-ready');
   } catch (err) {
     console.error(err);
