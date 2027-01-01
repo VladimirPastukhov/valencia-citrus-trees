@@ -1,10 +1,9 @@
-"""Refresh site/trees.js from Valencia's open tree inventory (CC BY 4.0). Run: python3 build_data.py"""
+"""Refresh site/trees.js with the citrus trees in Valencia's open tree inventory (CC BY 4.0). Run: python3 build_data.py"""
 import base64, collections, concurrent.futures, datetime, gzip, json, math, os, pathlib, re, sys, time, urllib.parse, urllib.request
 
 API = 'https://geoportal.valencia.es/server/rest/services/OPENDATA/MedioAmbiente/MapServer/151/query?'
 SCALE = 200_000  # 0.000005 degrees, about half a metre
-GROUPS = ['Deciduous', 'Evergreen', 'Palm', 'Conifer', 'Other']
-GROUP_OF = {'Caduco': 0, 'Caduca': 0, 'Perenne': 1, 'Palmacea': 2, 'Conifera': 3}
+CITRUS = ('citrus ', 'fortunella ')  # botanical names; Fortunella is kumquat
 HEIGHTS = ['', '0–4 m', '4–8 m', '8–12 m', 'over 12 m']
 
 def query(**params):
@@ -19,7 +18,7 @@ def query(**params):
             time.sleep(2)
 
 def page(offset):
-    return query(outFields='objectid,idarbol,nom_botanico,nom_comu_c,grupo,lugar,altura', outSR=4326,
+    return query(outFields='objectid,idarbol,nom_botanico,nom_comu_c,lugar,altura', outSR=4326,
                  orderByFields='objectid', resultOffset=offset, resultRecordCount=2000)['features']
 
 def clean(s): return re.sub(r'\s+', ' ', s or '').strip()
@@ -48,13 +47,12 @@ if len(rows) != total or len({f['attributes']['objectid'] for f in rows}) != tot
 unique = {}
 for f in rows:
     if f.get('geometry'): unique[f['attributes']['idarbol'] or f['attributes']['objectid']] = f
-trees, common, group = [], collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
+trees, common = [], collections.defaultdict(collections.Counter)
 for f in unique.values():
     a, g = f['attributes'], f['geometry']
     name = clean(a['nom_botanico'])
-    if name.lower() == 'falta': continue  # "missing": an empty planting spot
+    if not name.lower().startswith(CITRUS): continue
     common[name][clean(a['nom_comu_c'])] += 1
-    group[name][GROUP_OF.get(a['grupo'], 4)] += 1
     trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura'])))
 trees.sort(key=lambda t: (cell(t[0], t[1]), t[3], t[0]))
 species = sorted(common, key=lambda n: -sum(common[n].values()))
@@ -63,8 +61,8 @@ si, ti = {n: i for i, n in enumerate(species)}, {n: i for i, n in enumerate(stre
 body = b''.join(map(bytes, [
     zigzag(round(t[0] * SCALE) for t in trees), zigzag(round(t[1] * SCALE) for t in trees),
     zigzag(si[t[2]] for t in trees), zigzag(ti[t[3]] for t in trees), bytearray(t[4] for t in trees)]))
-head = json.dumps({'n': len(trees), 'scale': SCALE, 'groups': GROUPS, 'heights': HEIGHTS, 'streets': streets,
-    'species': [[n, common[n].most_common(1)[0][0], group[n].most_common(1)[0][0]] for n in species]},
+head = json.dumps({'n': len(trees), 'scale': SCALE, 'heights': HEIGHTS, 'streets': streets,
+    'species': [[n, common[n].most_common(1)[0][0]] for n in species]},
     ensure_ascii=False, separators=(',', ':')).encode()
 packed = gzip.compress(len(head).to_bytes(4, 'little') + head + body, 9, mtime=0)
 site = pathlib.Path(__file__).parent / 'site'
@@ -89,5 +87,5 @@ changed = not out.exists() or out.read_text() != text
 if changed: write(out, text)
 today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 write(site / 'checked.js', f'showChecked("{today}")')
-print(f'{total} rows, {len(unique)} distinct, {len(trees)} standing trees (was {before}), {len(species)} species, '
+print(f'{total} rows, {len(unique)} distinct, {len(trees)} citrus trees (was {before}), {len(species)} species, '
       f'{"updated" if changed else "no changes"}')

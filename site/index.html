@@ -3,35 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Every Tree in Valencia</title>
+<title>Citrus Trees of Valencia</title>
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://www.ign.es">
+<link rel="preconnect" href="https://tile.openstreetmap.org">
 <link rel="stylesheet" href="leaflet.css">
 <style>
 html,body,#map{height:100%;margin:0}
-#map{background:#e9ecec;font:14px/1.4 system-ui,sans-serif}
-.key{background:#fff;color:#26322f;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
-.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+#map{font:14px/1.4 system-ui,sans-serif}
+.key{background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
 .leaflet-popup-content{font-size:14px;line-height:1.45}
+.count{box-sizing:border-box;display:grid;place-items:center;border:2px solid #fff;border-radius:50%;
+  background:#b8430f;color:#fff;font-weight:650;font-variant-numeric:tabular-nums;box-shadow:0 1px 4px #0006}
+.count:hover{background:#8f320a}
 </style>
 </head>
 <body>
 <div id="map"></div>
 <script src="leaflet.js"></script>
 <script>
-const COLORS = ['#3b7dd8', '#16835b', '#d9731a', '#7b4bb3', '#6b7280'];
-const map = L.map('map', {maxZoom: 19, minZoom: 10}).setView([39.469, -0.376], 13);
-L.tileLayer('https://www.ign.es/wmts/ign-base?service=WMTS&request=GetTile&version=1.0.0&layer=IGNBase-gris&style=default&format=image/jpeg&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}', {maxZoom: 19,
-  attribution: 'Map: <a href="https://www.ign.es">IGN España</a>, CC BY 4.0 | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, duplicates and empty spots removed'
+const map = L.map('map', {maxZoom: 19, minZoom: 11}).setView([39.469, -0.376], 14);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, citrus only, duplicates removed'
 }).addTo(map);
-const key = L.control({position: 'bottomleft'});
+const key = L.control({position: 'topright'});
 key.onAdd = () => { key.el = L.DomUtil.create('div', 'key'); key.el.textContent = 'Loading trees…'; return key.el; };
 key.addTo(map);
-
 const checked = L.DomUtil.create('div');
 function showChecked(day) { checked.textContent = 'Synced ' + day; }
 
-const radius = z => z < 13 ? .8 : z < 14 ? 1.1 : z < 15 ? 1.6 : z < 16 ? 2.3 : z < 17 ? 3.2 : z < 18 ? 5 : 7;
+const SINGLE_ZOOM = 18;  // from here on every tree is drawn on its own
+const GROUP_PX = 70;     // below it, trees closer than this share one number
+
+// A clipped street tree in a square planter, with fruit in the species' colour.
+const picture = fruit => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40">
+<path d="M16 22v13" stroke="#7a5a3c" stroke-width="3"/><path d="M9 33h14l-2 6H11z" fill="#c9744a"/>
+<rect x="3" y="2" width="26" height="24" rx="10" fill="#2f7d4f" stroke="#fff" stroke-width="1.5"/>
+<path d="M7 12q1-6 8-6" fill="none" stroke="#69b183" stroke-width="2" stroke-linecap="round"/>
+<g fill="${fruit}"><circle cx="11" cy="15" r="2.9"/><circle cx="20" cy="10" r="2.9"/><circle cx="21" cy="19" r="2.9"/></g></svg>`);
+const PICTURES = {orange: picture('#ff9a2e'), lemon: picture('#ffe24a'), lime: picture('#b9e04c')};
+const fruitOf = latin => /limon|medica|maxima/i.test(latin) ? 'lemon' : /aurantifolia/i.test(latin) ? 'lime' : 'orange';
 
 async function showTrees(b64) {
   try {
@@ -51,67 +61,78 @@ async function showTrees(b64) {
     };
     const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n);
 
-    // World position in 0..1, plus runs of neighbouring trees with their bounds.
-    const X = new Float64Array(d.n), Y = new Float64Array(d.n), runs = [];
-    for (let i = 0, last; i < d.n; i++) {
-      const s = Math.sin(lat[i] / d.scale * Math.PI / 180);
-      const x = X[i] = lon[i] / d.scale / 360 + .5;
-      const y = Y[i] = .5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI);
-      const id = Math.floor(y * 32768) * 32768 + Math.floor(x * 32768);
-      let r = runs[runs.length - 1];
-      if (id !== last) { runs.push(r = {from: i, x0: x, x1: x, y0: y, y1: y}); last = id; }
-      r.to = i + 1;
-      r.x0 = Math.min(r.x0, x); r.x1 = Math.max(r.x1, x); r.y0 = Math.min(r.y0, y); r.y1 = Math.max(r.y1, y);
+    // x, y are pixels at zoom 0. Each zoom level is grouped from the one below it.
+    const levels = {};
+    levels[SINGLE_ZOOM] = Array.from({length: d.n}, (_, i) => {
+      const {x, y} = map.project([lat[i] / d.scale, lon[i] / d.scale], 0);
+      return {x, y, n: 1, tree: i, x0: x, x1: x, y0: y, y1: y};
+    });
+    for (let z = SINGLE_ZOOM - 1; z >= map.getMinZoom(); z--) {
+      const size = GROUP_PX / 2 ** z, cells = new Map(), out = [], used = new Set();
+      const cellKey = (cx, cy) => cx * 1e7 + cy;
+      for (const t of levels[z + 1]) {
+        const k = cellKey(Math.floor(t.x / size), Math.floor(t.y / size));
+        cells.has(k) ? cells.get(k).push(t) : cells.set(k, [t]);
+      }
+      for (const t of levels[z + 1]) {
+        if (used.has(t)) continue;
+        const near = [], cx = Math.floor(t.x / size), cy = Math.floor(t.y / size);
+        for (let i = -1; i < 2; i++) for (let j = -1; j < 2; j++)
+          for (const o of cells.get(cellKey(cx + i, cy + j)) || [])
+            if (!used.has(o) && Math.hypot(o.x - t.x, o.y - t.y) <= size) near.push(o);
+        near.forEach(o => used.add(o));
+        if (near.length === 1) { out.push(t); continue; }
+        const n = near.reduce((a, o) => a + o.n, 0);
+        out.push({n, x: near.reduce((a, o) => a + o.x * o.n, 0) / n, y: near.reduce((a, o) => a + o.y * o.n, 0) / n,
+          x0: Math.min(...near.map(o => o.x0)), x1: Math.max(...near.map(o => o.x1)),
+          y0: Math.min(...near.map(o => o.y0)), y1: Math.max(...near.map(o => o.y1))});
+      }
+      levels[z] = out;
     }
 
-    const Trees = L.GridLayer.extend({
-      createTile({x: tx, y: ty, z}) {
-        const c = document.createElement('canvas'), dpr = Math.min(devicePixelRatio || 1, 2);
-        c.width = c.height = 256 * dpr;
-        const g = c.getContext('2d'), size = 256 * 2 ** z, r = radius(z), pad = r / size;
-        const x0 = tx / 2 ** z - pad, x1 = (tx + 1) / 2 ** z + pad, y0 = ty / 2 ** z - pad, y1 = (ty + 1) / 2 ** z + pad;
-        const paths = COLORS.map(() => new Path2D());
-        for (const run of runs) {
-          if (run.x1 < x0 || run.x0 > x1 || run.y1 < y0 || run.y0 > y1) continue;
-          for (let i = run.from; i < run.to; i++) {
-            if (X[i] < x0 || X[i] > x1 || Y[i] < y0 || Y[i] > y1) continue;
-            const px = X[i] * size - tx * 256, py = Y[i] * size - ty * 256, path = paths[d.species[kind[i]][2]];
-            if (r < 2) path.rect(px - r, py - r, 2 * r, 2 * r);
-            else { path.moveTo(px + r, py); path.arc(px, py, r, 0, 7); }
-          }
-        }
-        g.scale(dpr, dpr);
-        g.globalAlpha = .85;
-        paths.forEach((path, k) => { g.fillStyle = COLORS[k]; g.fill(path); });
-        return c;
-      }
-    });
-    new Trees({maxZoom: 19, zIndex: 2, updateWhenZooming: false}).addTo(map);
-
-    map.on('click', e => {
-      const z = map.getZoom(), size = 256 * 2 ** z, at = map.project(e.latlng, z);
-      let best = -1, bestD = (Math.max(radius(z), 4) + 6) ** 2;
-      for (let i = 0; i < d.n; i++) {
-        const q = (X[i] * size - at.x) ** 2 + (Y[i] * size - at.y) ** 2;
-        if (q < bestD) { bestD = q; best = i; }
-      }
-      if (best < 0) return;
-      const [latin, name, group] = d.species[kind[best]], box = document.createElement('div');
+    const popup = i => {
+      const [latin, name] = d.species[kind[i]], box = document.createElement('div');
       const line = (tag, text) => { if (text) box.appendChild(document.createElement(tag)).textContent = text; };
-      line('strong', name || latin || 'Unknown species');
-      if (name && latin) { line('br', ' '); line('em', latin); }
-      line('div', [d.groups[group], d.heights[height[best]]].filter(Boolean).join(', '));
-      line('div', d.streets[street[best]]);
-      L.popup().setLatLng([lat[best] / d.scale, lon[best] / d.scale]).setContent(box).openOn(map);
-    });
+      line('strong', name || latin);
+      if (name && latin !== name) { box.appendChild(document.createElement('br')); line('em', latin); }
+      line('div', d.heights[height[i]]);
+      line('div', d.streets[street[i]]);
+      return box;
+    };
+    const treeMarker = (t, z) => {
+      const w = z < SINGLE_ZOOM ? 24 : z === SINGLE_ZOOM ? 28 : 38, h = w * 1.25, [latin, name] = d.species[kind[t.tree]];
+      return L.marker(map.unproject([t.x, t.y], 0), {alt: name || latin,
+        icon: L.icon({iconUrl: PICTURES[fruitOf(latin)], iconSize: [w, h], iconAnchor: [w / 2, h * .94], popupAnchor: [0, -h * .9]})
+      }).bindPopup(() => popup(t.tree));
+    };
+    const countMarker = t => {
+      const w = Math.round(26 + 7 * Math.log10(t.n)), label = t.n.toLocaleString('en');
+      return L.marker(map.unproject([t.x, t.y], 0), {title: label + ' citrus trees, click to zoom in',
+        icon: L.divIcon({className: 'count', html: label, iconSize: [w, w]})
+      }).on('click', () => {
+        const fit = L.latLngBounds(map.unproject([t.x0, t.y0], 0), map.unproject([t.x1, t.y1], 0));
+        map.setView(fit.getCenter(), Math.min(SINGLE_ZOOM, Math.max(map.getZoom() + 1, map.getBoundsZoom(fit))));
+      });
+    };
 
-    key.el.textContent = '';
-    key.el.append(d.n.toLocaleString('en') + ' trees');
-    d.groups.forEach((name, k) => {
-      const row = key.el.appendChild(document.createElement('div')), dot = row.appendChild(document.createElement('i'));
-      dot.style.background = COLORS[k];
-      row.append(name);
-    });
+    // Only what is on screen becomes a marker; markers already there are kept.
+    const layer = L.layerGroup().addTo(map);
+    let shown = new Map(), shownZoom;
+    const draw = () => {
+      const z = map.getZoom(), view = map.getBounds().pad(.2), next = new Map();
+      const a = map.project(view.getNorthWest(), 0), b = map.project(view.getSouthEast(), 0);
+      if (z !== shownZoom) { layer.clearLayers(); shown = new Map(); shownZoom = z; }
+      for (const t of levels[Math.min(z, SINGLE_ZOOM)]) {
+        if (t.x < a.x || t.x > b.x || t.y < a.y || t.y > b.y) continue;
+        next.set(t, shown.get(t) || (t.n > 1 ? countMarker(t) : treeMarker(t, z)).addTo(layer));
+      }
+      for (const [t, m] of shown) if (!next.has(t) && !m.isPopupOpen()) layer.removeLayer(m); else next.set(t, m);
+      shown = next;
+    };
+    map.on('moveend', draw);
+    draw();
+
+    key.el.textContent = d.n.toLocaleString('en') + ' citrus trees';
     key.el.append(checked);
     performance.mark('trees-ready');
   } catch (err) {
