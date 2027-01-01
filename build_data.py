@@ -56,8 +56,8 @@ for f in unique.values():
     trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura']), 0))
 current = len(trees)
 
-# The city's feed leaves out most parks and gardens. older_citrus.json is a fixed list from an
-# earlier city release; an entry gives way to a current citrus within 5 m,
+# The city's feed leaves out most parks and gardens. These files are fixed lists from earlier
+# city releases, numbered as the page expects (1, 2); an entry gives way to a current citrus within 5 m,
 # or to any other current entry within 2 m (neighbouring trees can stand 5 m apart).
 def metres(lat, lon): return lat * 111132, lon * 111320 * math.cos(math.radians(39.47))
 spots = collections.defaultdict(list)
@@ -65,12 +65,14 @@ for f in unique.values():
     y, x = metres(f['geometry']['y'], f['geometry']['x'])
     reach = 5 if clean(f['attributes']['nom_botanico']).lower().startswith(CITRUS) else 2
     spots[int(y // 5), int(x // 5)].append((y, x, reach))
-for lat, lon, name, usual, place in json.loads((pathlib.Path(__file__).parent / 'older_citrus.json').read_text())['trees']:
+STATIC = ['older_citrus.json', 'valenciaverde_citrus.json']
+for origin, (lat, lon, name, usual, place) in [(n, t) for n, file in enumerate(STATIC, 1)
+        for t in json.loads((pathlib.Path(__file__).parent / file).read_text())['trees']]:
     y, x = metres(lat, lon)
     if any(math.dist((y, x), s[:2]) <= s[2] for i in (-1, 0, 1) for j in (-1, 0, 1)
            for s in spots.get((int(y // 5) + i, int(x // 5) + j), ())): continue
     common[name][usual] += 1
-    trees.append((lat, lon, name, place, 0, 1))
+    trees.append((lat, lon, name, place, 0, origin))
 trees.sort(key=lambda t: (cell(t[0], t[1]), t[3], t[0]))
 species = sorted(common, key=lambda n: -sum(common[n].values()))
 streets = list(dict.fromkeys(t[3] for t in trees))

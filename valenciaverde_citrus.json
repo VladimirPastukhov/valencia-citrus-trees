@@ -1,0 +1,5004 @@
+{
+"source": "Ajuntament de València tree inventory, earlier release (CC BY 4.0), as shown on https://www.valenciaverde.es/arbolado/mapa-del-arbolado",
+"retrieved": "2027-01-01",
+"trees": [
+[
+39.447781,
+-0.37593,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Urbano De Malilla"
+],
+[
+39.447876,
+-0.375367,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447886,
+-0.375907,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Urbano De Malilla"
+],
+[
+39.447896,
+-0.375469,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447927,
+-0.375362,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447932,
+-0.37569,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447962,
+-0.375351,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447974,
+-0.375448,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.447978,
+-0.375675,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.448021,
+-0.375666,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.448784,
+-0.375986,
+"Citrus limon",
+"Limonero",
+"Parque Urbano De Malilla"
+],
+[
+39.451827,
+-0.404708,
+"Citrus aurantium",
+"Naranjo amargo",
+"C. Gremis, Dels(23430)"
+],
+[
+39.456227,
+-0.35014,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.45623,
+-0.350099,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.456281,
+-0.35016,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.456323,
+-0.350058,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.456331,
+-0.350226,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.456374,
+-0.350181,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.45638,
+-0.35012,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.456579,
+-0.350522,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 14)"
+],
+[
+39.458361,
+-0.377851,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458364,
+-0.377872,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458365,
+-0.377894,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458367,
+-0.377924,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.45837,
+-0.377946,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458372,
+-0.377967,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458377,
+-0.377991,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458378,
+-0.378018,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458379,
+-0.377848,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458381,
+-0.37787,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458383,
+-0.377893,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458387,
+-0.377919,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458391,
+-0.377942,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458392,
+-0.377965,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458397,
+-0.377989,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458397,
+-0.377845,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458398,
+-0.378015,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458398,
+-0.37787,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458402,
+-0.377892,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458405,
+-0.377917,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.45841,
+-0.377941,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458412,
+-0.377965,
+"Citrus limon",
+"Limonero",
+"Parque Central"
+],
+[
+39.458414,
+-0.377987,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Parque Central"
+],
+[
+39.458421,
+-0.377839,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Central"
+],
+[
+39.459977,
+-0.356878,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 12)"
+],
+[
+39.460096,
+-0.382461,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.460102,
+-0.382502,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.460106,
+-0.382537,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.46011,
+-0.382578,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.460194,
+-0.40081,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.460307,
+-0.337151,
+"Citrus limon",
+"Limonero",
+"Del Barco C (Huertos Urbanos)"
+],
+[
+39.460363,
+-0.337126,
+"Citrus reticulata",
+"Mandarino clementino",
+"Del Barco C (Huertos Urbanos)"
+],
+[
+39.460382,
+-0.382511,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.46041,
+-0.337106,
+"Citrus reticulata",
+"Mandarino clementino",
+"Del Barco C (Huertos Urbanos)"
+],
+[
+39.460436,
+-0.382505,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Vicent Màrtir"
+],
+[
+39.460459,
+-0.337089,
+"Citrus limon",
+"Limonero",
+"Del Barco C (Huertos Urbanos)"
+],
+[
+39.460702,
+-0.333675,
+"Citrus aurantium",
+"Naranjo amargo",
+"Tribunal De Les Aigües Pl Y Adyacentes (Reales Atarazanas)"
+],
+[
+39.460834,
+-0.333689,
+"Citrus aurantium",
+"Naranjo amargo",
+"Tribunal De Les Aigües Pl Y Adyacentes (Reales Atarazanas)"
+],
+[
+39.46084,
+-0.333768,
+"Citrus aurantium",
+"Naranjo amargo",
+"Tribunal De Les Aigües Pl Y Adyacentes (Reales Atarazanas)"
+],
+[
+39.461222,
+-0.400867,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.46152,
+-0.400888,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.461633,
+-0.400896,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.462306,
+-0.400595,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.462419,
+-0.400603,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.462688,
+-0.400967,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.463009,
+-0.341661,
+"Citrus aurantium",
+"Naranjo amargo",
+"José Aguilar C"
+],
+[
+39.463269,
+-0.329103,
+"Citrus aurantium",
+"Naranjo amargo",
+"Armada Española Pl"
+],
+[
+39.463273,
+-0.329242,
+"Citrus aurantium",
+"Naranjo amargo",
+"Armada Española Pl"
+],
+[
+39.463334,
+-0.400676,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.463515,
+-0.400688,
+"Citrus aurantium",
+"Naranjo amargo",
+"Fray Junipero Serra C (Archiduque Carlos C - Tres Forques C)"
+],
+[
+39.464269,
+-0.358854,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464314,
+-0.358871,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464349,
+-0.358893,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464371,
+-0.337194,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jerónimo De Monsoriu C (Estación Metro)"
+],
+[
+39.464392,
+-0.358916,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464465,
+-0.358952,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464503,
+-0.358972,
+"Citrus medica",
+"Cidro",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464547,
+-0.358997,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464924,
+-0.33763,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jerónimo De Monsoriu C (Estación Metro)"
+],
+[
+39.464933,
+-0.359194,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464945,
+-0.337698,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jerónimo De Monsoriu C (Estación Metro)"
+],
+[
+39.464968,
+-0.337775,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jerónimo De Monsoriu C (Estación Metro)"
+],
+[
+39.464977,
+-0.359216,
+"Citrus aurantifolia",
+"Lima",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.464992,
+-0.337854,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jerónimo De Monsoriu C (Estación Metro)"
+],
+[
+39.46501,
+-0.359232,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465055,
+-0.359253,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465091,
+-0.359269,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465131,
+-0.359295,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465165,
+-0.359312,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465211,
+-0.359335,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465245,
+-0.359349,
+"Citrus limon 'Variegata'",
+"Limonero variegado",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465285,
+-0.359372,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.46532,
+-0.35939,
+"Citrus aurantium",
+"Naranjo amargo",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465362,
+-0.359413,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465396,
+-0.35943,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465415,
+-0.372739,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Marques Del Turia"
+],
+[
+39.465441,
+-0.359449,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465452,
+-0.372364,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.465556,
+-0.372448,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.465562,
+-0.359507,
+"Citrus aurantifolia",
+"Lima",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465599,
+-0.359531,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465623,
+-0.396229,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465644,
+-0.359556,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465684,
+-0.359575,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465699,
+-0.396171,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465711,
+-0.396123,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465717,
+-0.396237,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465724,
+-0.359593,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465729,
+-0.396189,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465733,
+-0.396031,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.46574,
+-0.395988,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465743,
+-0.396137,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465748,
+-0.395949,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465749,
+-0.396249,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465756,
+-0.396089,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465764,
+-0.359614,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465767,
+-0.395864,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465771,
+-0.396043,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465785,
+-0.396261,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465785,
+-0.395964,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465806,
+-0.395703,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465807,
+-0.359636,
+"Citrus aurantium var. myrtifolia",
+"Naranjo moruno",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465818,
+-0.395655,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465832,
+-0.396278,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465845,
+-0.395713,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.46585,
+-0.359659,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465852,
+-0.395664,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465869,
+-0.39629,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465873,
+-0.395634,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.46589,
+-0.359681,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465895,
+-0.395494,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465908,
+-0.395442,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.46591,
+-0.396313,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.465919,
+-0.395242,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465921,
+-0.395395,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465931,
+-0.3597,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.465933,
+-0.395355,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465942,
+-0.395301,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465942,
+-0.395152,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465949,
+-0.396329,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.46595,
+-0.395263,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465976,
+-0.395164,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465976,
+-0.395006,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465998,
+-0.39512,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.465998,
+-0.394922,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.466007,
+-0.396346,
+"Citrus aurantifolia",
+"Lima",
+"Parque Del Oeste"
+],
+[
+39.466023,
+-0.394973,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque Del Oeste"
+],
+[
+39.466502,
+-0.369861,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.466638,
+-0.342877,
+"Citrus limon",
+"Limonero",
+"Jardin De Aiora"
+],
+[
+39.466642,
+-0.342912,
+"Citrus limon",
+"Limonero",
+"Jardin De Aiora"
+],
+[
+39.466666,
+-0.342916,
+"Citrus limon",
+"Limonero",
+"Jardin De Aiora"
+],
+[
+39.466673,
+-0.342889,
+"Citrus limon",
+"Limonero",
+"Jardin De Aiora"
+],
+[
+39.466724,
+-0.369321,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.466726,
+-0.360105,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.466769,
+-0.360128,
+"Citrus aurantifolia",
+"Lima",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.46681,
+-0.360144,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.466837,
+-0.369406,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.466851,
+-0.360162,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.466936,
+-0.360207,
+"Citrus aurantifolia",
+"Lima",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.466976,
+-0.360229,
+"Citrus aurantifolia",
+"Lima",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467015,
+-0.36025,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467054,
+-0.36027,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467097,
+-0.360291,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467132,
+-0.368652,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.467176,
+-0.368545,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.467247,
+-0.360365,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467276,
+-0.360383,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467299,
+-0.368303,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.467318,
+-0.360405,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467349,
+-0.360417,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467385,
+-0.333586,
+"Citrus limon",
+"Limonero",
+"Justo Vilar C - Ernesto Anastasio C (Mercado Cabanyal)"
+],
+[
+39.467393,
+-0.360441,
+"Citrus limon",
+"Limonero",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467397,
+-0.367747,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Gv Marques Del Turia"
+],
+[
+39.467427,
+-0.360458,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.46747,
+-0.36048,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467499,
+-0.360498,
+"Citrus limon",
+"Limonero",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467505,
+-0.367858,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Gv Marques Del Turia"
+],
+[
+39.467543,
+-0.360517,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467574,
+-0.360533,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467589,
+-0.332884,
+"Citrus limon",
+"Limonero",
+"Justo Vilar C - Ernesto Anastasio C (Mercado Cabanyal)"
+],
+[
+39.467617,
+-0.360556,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467652,
+-0.36057,
+"Citrus aurantium var. myrtifolia",
+"Naranjo moruno",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467668,
+-0.367067,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Gv Marques Del Turia"
+],
+[
+39.467691,
+-0.360594,
+"Citrus reticulata",
+"Mandarino clementino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467725,
+-0.360609,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467766,
+-0.360633,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.467785,
+-0.367153,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Gv Marques Del Turia"
+],
+[
+39.467875,
+-0.366594,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.467988,
+-0.366679,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.468017,
+-0.336733,
+"Citrus aurantium",
+"Naranjo amargo",
+"Maderas C"
+],
+[
+39.468032,
+-0.344658,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468105,
+-0.362275,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468107,
+-0.361237,
+"Citrus aurantium",
+"Naranjo amargo",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.468121,
+-0.366307,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Marques Del Turia"
+],
+[
+39.468122,
+-0.366002,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.468124,
+-0.344644,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468148,
+-0.34464,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468156,
+-0.362368,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468158,
+-0.36126,
+"Citrus aurantium",
+"Naranjo amargo",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.468182,
+-0.344666,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468225,
+-0.362413,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468238,
+-0.366087,
+"Citrus limon",
+"Limonero",
+"Gv Marques Del Turia"
+],
+[
+39.468259,
+-0.344602,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468267,
+-0.361317,
+"Citrus aurantium",
+"Naranjo amargo",
+"Alameda Pso (Palau De La Música)"
+],
+[
+39.468334,
+-0.332664,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468339,
+-0.33271,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468343,
+-0.332758,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468347,
+-0.332807,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468395,
+-0.365369,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.468446,
+-0.334187,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.46845,
+-0.334232,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468453,
+-0.334283,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468456,
+-0.334328,
+"Citrus aurantium",
+"Naranjo amargo",
+"Martí Grajales C"
+],
+[
+39.468477,
+-0.343941,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Aiora"
+],
+[
+39.468499,
+-0.365439,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.4686,
+-0.364957,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Marques Del Turia"
+],
+[
+39.468616,
+-0.363152,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468648,
+-0.363176,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.46865,
+-0.363098,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468654,
+-0.363057,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 11)"
+],
+[
+39.468691,
+-0.364942,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Marques Del Turia"
+],
+[
+39.468739,
+-0.364521,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.468859,
+-0.36461,
+"Citrus aurantifolia",
+"Lima",
+"Gv Marques Del Turia"
+],
+[
+39.469326,
+-0.384007,
+"Citrus aurantium",
+"Naranjo amargo",
+"Ramón Y Cajal"
+],
+[
+39.469492,
+-0.362884,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 10)"
+],
+[
+39.469517,
+-0.363373,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 10)"
+],
+[
+39.469519,
+-0.363476,
+"Citrus paradisi",
+"Toronjo/Pomelo",
+"Jardin Del Turia (Tramo 10)"
+],
+[
+39.469566,
+-0.363148,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 10)"
+],
+[
+39.469648,
+-0.363374,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 10)"
+],
+[
+39.470761,
+-0.385425,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.470801,
+-0.385308,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.471082,
+-0.355489,
+"Citrus aurantium",
+"Naranjo amargo",
+"Chile C - Ernesto Ferrer C"
+],
+[
+39.471124,
+-0.358111,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471131,
+-0.358136,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471139,
+-0.358169,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471146,
+-0.35819,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.47115,
+-0.35821,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471159,
+-0.35823,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471165,
+-0.38552,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.471185,
+-0.358215,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471202,
+-0.385555,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.471205,
+-0.358207,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471227,
+-0.358194,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471247,
+-0.358185,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471247,
+-0.358041,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471254,
+-0.385764,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.471258,
+-0.358073,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471263,
+-0.358175,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471264,
+-0.358097,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471265,
+-0.354957,
+"Citrus aurantium",
+"Naranjo amargo",
+"Chile C - Ernesto Ferrer C"
+],
+[
+39.47127,
+-0.358116,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471276,
+-0.358142,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471283,
+-0.358176,
+"Citrus aurantium",
+"Naranjo amargo",
+"Aragón Av (Ii) (Estación Metro)"
+],
+[
+39.471294,
+-0.354874,
+"Citrus aurantium",
+"Naranjo amargo",
+"Chile C - Ernesto Ferrer C"
+],
+[
+39.471333,
+-0.385634,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.471345,
+-0.345044,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.471425,
+-0.372422,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Pintor Sorolla"
+],
+[
+39.47144,
+-0.345368,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.471463,
+-0.345477,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.471579,
+-0.34586,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.472032,
+-0.386324,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.472143,
+-0.38642,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.472165,
+-0.386377,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.472193,
+-0.386306,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.472503,
+-0.331679,
+"Citrus aurantium",
+"Naranjo amargo",
+"Iglesia De Los Ángeles Pl"
+],
+[
+39.47257,
+-0.331676,
+"Citrus aurantium",
+"Naranjo amargo",
+"Iglesia De Los Ángeles Pl"
+],
+[
+39.472604,
+-0.331668,
+"Citrus aurantium",
+"Naranjo amargo",
+"Iglesia De Los Ángeles Pl"
+],
+[
+39.472664,
+-0.331827,
+"Citrus aurantium",
+"Naranjo amargo",
+"Iglesia De Los Ángeles Pl"
+],
+[
+39.472921,
+-0.345772,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.472933,
+-0.345812,
+"Citrus aurantium",
+"Naranjo amargo",
+"Explorador Andrés C - Actriz Encarna Mañez C"
+],
+[
+39.473025,
+-0.350733,
+"Citrus aurantium",
+"Naranjo amargo",
+"Yecla C Y Adyacentes (Barrio Amistad)"
+],
+[
+39.473034,
+-0.336505,
+"Citrus aurantium",
+"Naranjo amargo",
+"Camí Del Cabanyal C - Jose Mª Haro C"
+],
+[
+39.473134,
+-0.334464,
+"Citrus aurantifolia",
+"Lima",
+"Campillo De Altobuey C Y Adyacentes (Grupo Viviendas Beteró)"
+],
+[
+39.473241,
+-0.336323,
+"Citrus limon",
+"Limonero",
+"Camí Del Cabanyal C - Jose Mª Haro C"
+],
+[
+39.473924,
+-0.35501,
+"Citrus aurantium",
+"Naranjo amargo",
+"Polo Y Peyrolón C"
+],
+[
+39.474266,
+-0.334783,
+"Citrus aurantium",
+"Naranjo amargo",
+"Campillo De Altobuey C Y Adyacentes (Grupo Viviendas Beteró)"
+],
+[
+39.474666,
+-0.363072,
+"Citrus aurantifolia",
+"Lima",
+"Polo De Bernabé Pl"
+],
+[
+39.474831,
+-0.4036,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 1)"
+],
+[
+39.474887,
+-0.36297,
+"Citrus aurantium",
+"Naranjo amargo",
+"Polo De Bernabé Pl"
+],
+[
+39.474939,
+-0.336319,
+"Citrus aurantium",
+"Naranjo amargo",
+"Campillo De Altobuey C Y Adyacentes (Grupo Viviendas Beteró)"
+],
+[
+39.475014,
+-0.366697,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 9)"
+],
+[
+39.475038,
+-0.336274,
+"Citrus aurantium",
+"Naranjo amargo",
+"Campillo De Altobuey C Y Adyacentes (Grupo Viviendas Beteró)"
+],
+[
+39.475121,
+-0.36678,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 9)"
+],
+[
+39.47513,
+-0.335618,
+"Citrus aurantium",
+"Naranjo amargo",
+"Campillo De Altobuey C Y Adyacentes (Grupo Viviendas Beteró)"
+],
+[
+39.47647,
+-0.374841,
+"Citrus aurantium",
+"Naranjo amargo",
+"Micalet C"
+],
+[
+39.47659,
+-0.375764,
+"Citrus aurantium",
+"Naranjo amargo",
+"Caballeros C - La Virgen Pl (Palau De La Generalitat)"
+],
+[
+39.476666,
+-0.3896,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.476698,
+-0.389541,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.47675,
+-0.389656,
+"Citrus aurantium",
+"Naranjo amargo",
+"Gv Fernando El Catolico"
+],
+[
+39.476891,
+-0.370024,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.476969,
+-0.370582,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477023,
+-0.370441,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477042,
+-0.370652,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477061,
+-0.37051,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477142,
+-0.370376,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477171,
+-0.388352,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477174,
+-0.370594,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477185,
+-0.370463,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477197,
+-0.388292,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477202,
+-0.388362,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477226,
+-0.388296,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477236,
+-0.388377,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477239,
+-0.370697,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477244,
+-0.388305,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477264,
+-0.388387,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477273,
+-0.388313,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477296,
+-0.3884,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477309,
+-0.388327,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477326,
+-0.388411,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477338,
+-0.388342,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Las Hesperides"
+],
+[
+39.477355,
+-0.388423,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477359,
+-0.370741,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477372,
+-0.388354,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477387,
+-0.388432,
+"Citrus maxima",
+"Pummelo, Shaddok, Zamboa",
+"Jardin De Las Hesperides"
+],
+[
+39.477399,
+-0.388364,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477414,
+-0.370976,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477415,
+-0.388439,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477429,
+-0.388373,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477436,
+-0.370838,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477444,
+-0.388448,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477456,
+-0.388387,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477471,
+-0.388458,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477478,
+-0.371071,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477482,
+-0.388387,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477493,
+-0.367997,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardines Del Real"
+],
+[
+39.477498,
+-0.388471,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477512,
+-0.3884,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477528,
+-0.368037,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardines Del Real"
+],
+[
+39.477534,
+-0.36795,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardines Del Real"
+],
+[
+39.47754,
+-0.388409,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477544,
+-0.388487,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477564,
+-0.367998,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardines Del Real"
+],
+[
+39.477572,
+-0.388424,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Las Hesperides"
+],
+[
+39.477573,
+-0.388498,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.47759,
+-0.371101,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477601,
+-0.388509,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477615,
+-0.388436,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477639,
+-0.388523,
+"Citrus limon",
+"Limonero",
+"Jardin De Las Hesperides"
+],
+[
+39.477641,
+-0.388084,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin De Las Hesperides"
+],
+[
+39.477649,
+-0.371188,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477651,
+-0.388451,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477661,
+-0.388457,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477688,
+-0.388472,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477705,
+-0.371439,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477716,
+-0.388482,
+"Citrus medica",
+"Cidro",
+"Jardin De Las Hesperides"
+],
+[
+39.477738,
+-0.36976,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477966,
+-0.370117,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477967,
+-0.371867,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.477988,
+-0.36162,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478003,
+-0.371917,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478003,
+-0.370213,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478029,
+-0.361623,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478039,
+-0.370698,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47806,
+-0.371795,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478063,
+-0.37078,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478086,
+-0.370472,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478087,
+-0.369944,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478093,
+-0.370741,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478097,
+-0.370788,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478117,
+-0.370627,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478123,
+-0.370686,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478126,
+-0.370753,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478128,
+-0.370004,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478154,
+-0.370732,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478158,
+-0.371939,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47816,
+-0.372193,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47816,
+-0.370058,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47817,
+-0.370661,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478178,
+-0.370621,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478182,
+-0.370706,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478193,
+-0.372032,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478207,
+-0.370137,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478233,
+-0.367542,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Jardines Del Real"
+],
+[
+39.47825,
+-0.37021,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478258,
+-0.372357,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47826,
+-0.367681,
+"Fortunella margarita",
+"Kumquat/Quinoto/Naranjo enano/Naranjo chino",
+"Jardines Del Real"
+],
+[
+39.478282,
+-0.370813,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478282,
+-0.367576,
+"Citrus aurantifolia",
+"Lima",
+"Jardines Del Real"
+],
+[
+39.478286,
+-0.370261,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478328,
+-0.370311,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478338,
+-0.35084,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478347,
+-0.350536,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478349,
+-0.350697,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478351,
+-0.350458,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478351,
+-0.350166,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478352,
+-0.350618,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478353,
+-0.35008,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478354,
+-0.35035,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Albalat Dels Tarongers"
+],
+[
+39.478357,
+-0.349896,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478357,
+-0.348881,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478358,
+-0.349625,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478359,
+-0.349999,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478359,
+-0.349787,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478359,
+-0.348963,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.47836,
+-0.349707,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478362,
+-0.349102,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478363,
+-0.348718,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478364,
+-0.349183,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478364,
+-0.3488,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478366,
+-0.370382,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478369,
+-0.349019,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478403,
+-0.370453,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478408,
+-0.372369,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478445,
+-0.371116,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478445,
+-0.370513,
+"Citrus reticulata",
+"Mandarino clementino",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478446,
+-0.37059,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478488,
+-0.371201,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478491,
+-0.367304,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardines Del Real"
+],
+[
+39.478522,
+-0.370724,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478565,
+-0.370774,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478601,
+-0.353121,
+"Citrus reticulata",
+"Mandarino clementino",
+"Fray Luis Colomer Pl"
+],
+[
+39.47861,
+-0.353143,
+"Citrus reticulata",
+"Mandarino clementino",
+"Fray Luis Colomer Pl"
+],
+[
+39.478614,
+-0.35311,
+"Citrus reticulata",
+"Mandarino clementino",
+"Fray Luis Colomer Pl"
+],
+[
+39.478624,
+-0.370897,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47863,
+-0.353132,
+"Citrus reticulata",
+"Mandarino clementino",
+"Fray Luis Colomer Pl"
+],
+[
+39.478646,
+-0.371202,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478678,
+-0.37145,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478681,
+-0.371037,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478685,
+-0.371281,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478687,
+-0.355884,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.478718,
+-0.348519,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478725,
+-0.371113,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478726,
+-0.355939,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.478737,
+-0.371546,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478752,
+-0.371172,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478756,
+-0.348599,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478771,
+-0.364415,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478783,
+-0.371245,
+"Citrus aurantifolia",
+"Lima",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478799,
+-0.356036,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.478805,
+-0.348771,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478816,
+-0.348829,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Albalat Dels Tarongers"
+],
+[
+39.478835,
+-0.356083,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.478873,
+-0.364719,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478884,
+-0.397327,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478891,
+-0.371475,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.478895,
+-0.36436,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478904,
+-0.39719,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478913,
+-0.356188,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.478921,
+-0.397349,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478931,
+-0.397212,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478957,
+-0.397376,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478963,
+-0.397236,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.478983,
+-0.364652,
+"Citrus aurantium",
+"Naranjo amargo",
+"Blasco Ibañez Av (I)"
+],
+[
+39.478994,
+-0.397403,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479,
+-0.397259,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479001,
+-0.371956,
+"Citrus limon",
+"Limonero",
+"Jardin Del Turia (Tramo 8)"
+],
+[
+39.47903,
+-0.397429,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479032,
+-0.397285,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479072,
+-0.397456,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479073,
+-0.397313,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479108,
+-0.397483,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479114,
+-0.397341,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.47914,
+-0.397508,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479155,
+-0.397368,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479182,
+-0.397535,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479187,
+-0.397393,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.47923,
+-0.397413,
+"Citrus aurantium",
+"Naranjo amargo",
+"Catadau C Y Adyacentes"
+],
+[
+39.479613,
+-0.343623,
+"Citrus aurantium",
+"Naranjo amargo",
+"Los Naranjos Av (Politécnico)"
+],
+[
+39.479674,
+-0.343832,
+"Citrus aurantium",
+"Naranjo amargo",
+"Los Naranjos Av (Politécnico)"
+],
+[
+39.479713,
+-0.355717,
+"Citrus aurantium",
+"Naranjo amargo",
+"Nelson Mandela Pl"
+],
+[
+39.480084,
+-0.396657,
+"Citrus aurantifolia",
+"Lima",
+"Grabador Enguídanos C (Jardín De Paco Llosa)"
+],
+[
+39.480214,
+-0.392088,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.48042,
+-0.396878,
+"Citrus aurantifolia",
+"Lima",
+"Grabador Enguídanos C (Jardín De Paco Llosa)"
+],
+[
+39.480446,
+-0.396839,
+"Citrus aurantifolia",
+"Lima",
+"Grabador Enguídanos C (Jardín De Paco Llosa)"
+],
+[
+39.480468,
+-0.346597,
+"Citrus aurantium",
+"Naranjo amargo",
+"Los Naranjos Av (Politécnico)"
+],
+[
+39.480672,
+-0.397275,
+"Citrus aurantium",
+"Naranjo amargo",
+"Dragaminas C"
+],
+[
+39.480705,
+-0.358607,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.480836,
+-0.399607,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.480862,
+-0.397183,
+"Citrus aurantium",
+"Naranjo amargo",
+"Dragaminas C"
+],
+[
+39.480866,
+-0.399544,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.480867,
+-0.397122,
+"Citrus aurantium",
+"Naranjo amargo",
+"Dragaminas C"
+],
+[
+39.480896,
+-0.399477,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.480907,
+-0.397017,
+"Citrus aurantium",
+"Naranjo amargo",
+"Dragaminas C"
+],
+[
+39.480927,
+-0.399415,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.480952,
+-0.39935,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.480978,
+-0.39929,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.481043,
+-0.399198,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.481073,
+-0.399131,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.481099,
+-0.399069,
+"Citrus aurantium",
+"Naranjo amargo",
+"Badajoz Pl Y Laterales"
+],
+[
+39.482105,
+-0.393449,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.482202,
+-0.361895,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"El Bachiller C Y Adyacentes"
+],
+[
+39.482582,
+-0.353531,
+"Citrus aurantium",
+"Naranjo amargo",
+"Diógenes López Mechó (Metge) C (Espai Vert)"
+],
+[
+39.482646,
+-0.326351,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Isabel De Villena C (Núm 159) (Casa Museo Blasco Ibáñez)"
+],
+[
+39.482711,
+-0.35347,
+"Citrus aurantium",
+"Naranjo amargo",
+"Diógenes López Mechó (Metge) C (Espai Vert)"
+],
+[
+39.48275,
+-0.353437,
+"Citrus aurantium",
+"Naranjo amargo",
+"Diógenes López Mechó (Metge) C (Espai Vert)"
+],
+[
+39.482759,
+-0.326335,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Isabel De Villena C (Núm 159) (Casa Museo Blasco Ibáñez)"
+],
+[
+39.482793,
+-0.326512,
+"Citrus limon",
+"Limonero",
+"Isabel De Villena C (Núm 159) (Casa Museo Blasco Ibáñez)"
+],
+[
+39.482902,
+-0.361561,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.483011,
+-0.361707,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.483097,
+-0.361815,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.48326,
+-0.362039,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.483542,
+-0.394477,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.483955,
+-0.394774,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.484625,
+-0.395255,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.485236,
+-0.364703,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av (Ii)"
+],
+[
+39.48612,
+-0.35557,
+"Citrus aurantium",
+"Naranjo amargo",
+"Murta C - Poeta Blas De Otero C"
+],
+[
+39.486125,
+-0.355523,
+"Citrus aurantium",
+"Naranjo amargo",
+"Murta C - Poeta Blas De Otero C"
+],
+[
+39.486127,
+-0.355434,
+"Citrus aurantium",
+"Naranjo amargo",
+"Murta C - Poeta Blas De Otero C"
+],
+[
+39.486149,
+-0.35562,
+"Citrus aurantium",
+"Naranjo amargo",
+"Murta C - Poeta Blas De Otero C"
+],
+[
+39.486302,
+-0.36614,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av"
+],
+[
+39.486386,
+-0.381367,
+"Citrus limon",
+"Limonero",
+"Parque De Marxalenes"
+],
+[
+39.486399,
+-0.381357,
+"Citrus limon",
+"Limonero",
+"Parque De Marxalenes"
+],
+[
+39.486633,
+-0.385231,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486636,
+-0.395911,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486675,
+-0.385249,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.48668,
+-0.396089,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486691,
+-0.395777,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486698,
+-0.385356,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486715,
+-0.396007,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486746,
+-0.385272,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486747,
+-0.395651,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486782,
+-0.385387,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486805,
+-0.395807,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486809,
+-0.385295,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486826,
+-0.385403,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486846,
+-0.366868,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av"
+],
+[
+39.486847,
+-0.395705,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.486869,
+-0.385419,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486869,
+-0.385316,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486912,
+-0.385332,
+"Citrus aurantium",
+"Naranjo amargo",
+"Portugal Av - Trirreme C - Gilet C"
+],
+[
+39.486945,
+-0.396449,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.487025,
+-0.396517,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.487114,
+-0.396582,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.487176,
+-0.395337,
+"Citrus aurantium",
+"Naranjo amargo",
+"Joaquin Muñoz Peirats Pl"
+],
+[
+39.487298,
+-0.396714,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.487467,
+-0.381411,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487486,
+-0.381301,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487505,
+-0.381423,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487529,
+-0.381315,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487545,
+-0.381348,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487569,
+-0.396897,
+"Citrus aurantium",
+"Naranjo amargo",
+"Pio Xii Av - De Les Corts Valencianes Av"
+],
+[
+39.487571,
+-0.381574,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487573,
+-0.381284,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487583,
+-0.381679,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487587,
+-0.381319,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487596,
+-0.381641,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487611,
+-0.381501,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487621,
+-0.381342,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Marxalenes"
+],
+[
+39.487635,
+-0.381439,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.48764,
+-0.381386,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Marxalenes"
+],
+[
+39.487652,
+-0.38132,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Marxalenes"
+],
+[
+39.487661,
+-0.381858,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487672,
+-0.381663,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487672,
+-0.381364,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Marxalenes"
+],
+[
+39.487688,
+-0.381756,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487727,
+-0.381418,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487728,
+-0.381777,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487744,
+-0.381808,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487752,
+-0.381647,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.487792,
+-0.393556,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sierra Martes C"
+],
+[
+39.487863,
+-0.38172,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Marxalenes"
+],
+[
+39.488132,
+-0.387149,
+"Citrus limon",
+"Limonero",
+"Joaquin Dualde Pl"
+],
+[
+39.488299,
+-0.368822,
+"Citrus aurantium",
+"Naranjo amargo",
+"Primado Reig Av"
+],
+[
+39.488721,
+-0.380057,
+"Citrus aurantium",
+"Naranjo amargo",
+"Just Ramírez C (I)"
+],
+[
+39.48879,
+-0.371137,
+"Citrus aurantium",
+"Naranjo amargo",
+"Hermanos Fabrilo C - Profesor Tierno Galvan Pl"
+],
+[
+39.488809,
+-0.363268,
+"Citrus aurantium",
+"Naranjo amargo",
+"Viver C - Vinaroz C (Alquería Purísima)"
+],
+[
+39.488822,
+-0.371247,
+"Citrus aurantium",
+"Naranjo amargo",
+"Hermanos Fabrilo C - Profesor Tierno Galvan Pl"
+],
+[
+39.488845,
+-0.371332,
+"Citrus aurantium",
+"Naranjo amargo",
+"Hermanos Fabrilo C - Profesor Tierno Galvan Pl"
+],
+[
+39.488866,
+-0.371409,
+"Citrus aurantium",
+"Naranjo amargo",
+"Hermanos Fabrilo C - Profesor Tierno Galvan Pl"
+],
+[
+39.488916,
+-0.363727,
+"Citrus aurantium",
+"Naranjo amargo",
+"Viver C - Vinaroz C (Alquería Purísima)"
+],
+[
+39.489038,
+-0.371026,
+"Citrus aurantium",
+"Naranjo amargo",
+"Hermanos Fabrilo C - Profesor Tierno Galvan Pl"
+],
+[
+39.490403,
+-0.391577,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490418,
+-0.391616,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490437,
+-0.391654,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490456,
+-0.391721,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490515,
+-0.391733,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490546,
+-0.391923,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490558,
+-0.391843,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490594,
+-0.392024,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.49061,
+-0.392864,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490617,
+-0.392072,
+"Citrus aurantium",
+"Naranjo amargo",
+"C Florista (30510)"
+],
+[
+39.490621,
+-0.392798,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490629,
+-0.392905,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490648,
+-0.392947,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490679,
+-0.392923,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490683,
+-0.39275,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490712,
+-0.392726,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490733,
+-0.392768,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490741,
+-0.392875,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490752,
+-0.392809,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.490772,
+-0.392851,
+"Citrus aurantium",
+"Naranjo amargo",
+"Vicente Andrés Estellés Pl"
+],
+[
+39.492012,
+-0.357781,
+"Citrus aurantium",
+"Naranjo amargo",
+"Capitanes Galán Y García Hdez. Pl"
+],
+[
+39.492061,
+-0.357853,
+"Citrus aurantium",
+"Naranjo amargo",
+"Capitanes Galán Y García Hdez. Pl"
+],
+[
+39.492063,
+-0.357932,
+"Citrus aurantium",
+"Naranjo amargo",
+"Capitanes Galán Y García Hdez. Pl"
+],
+[
+39.492078,
+-0.405344,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492091,
+-0.405281,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492093,
+-0.405404,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492103,
+-0.405332,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492137,
+-0.405353,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492144,
+-0.40526,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492166,
+-0.405249,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492174,
+-0.405273,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.49219,
+-0.405238,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492219,
+-0.405353,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492223,
+-0.405253,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.49223,
+-0.405283,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.49226,
+-0.405302,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492334,
+-0.405311,
+"Citrus aurantium",
+"Naranjo amargo",
+"Jardin De Polifilo"
+],
+[
+39.492366,
+-0.370545,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492374,
+-0.365137,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492375,
+-0.365171,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492383,
+-0.357466,
+"Citrus aurantium",
+"Naranjo amargo",
+"Capitanes Galán Y García Hdez. Pl"
+],
+[
+39.492394,
+-0.370523,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492417,
+-0.37051,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492442,
+-0.365069,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Orriols"
+],
+[
+39.492447,
+-0.370487,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.49245,
+-0.357385,
+"Citrus aurantium",
+"Naranjo amargo",
+"Capitanes Galán Y García Hdez. Pl"
+],
+[
+39.492451,
+-0.365146,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492456,
+-0.364965,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492467,
+-0.365241,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492494,
+-0.4049,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492498,
+-0.404962,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492508,
+-0.365148,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Orriols"
+],
+[
+39.492508,
+-0.36507,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Orriols"
+],
+[
+39.492526,
+-0.365254,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492527,
+-0.370424,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492527,
+-0.36498,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492554,
+-0.404978,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492558,
+-0.404897,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492561,
+-0.404796,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492567,
+-0.405048,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492574,
+-0.370393,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492578,
+-0.365049,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Orriols"
+],
+[
+39.49258,
+-0.365165,
+"Citrus reshnii",
+"Mandarino Cleopatra",
+"Parque De Orriols"
+],
+[
+39.492586,
+-0.365137,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Orriols"
+],
+[
+39.492614,
+-0.370361,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492615,
+-0.405131,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492622,
+-0.404784,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492624,
+-0.405036,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492633,
+-0.404678,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.49266,
+-0.370323,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492671,
+-0.405081,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492671,
+-0.404744,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492702,
+-0.404812,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492704,
+-0.405126,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492704,
+-0.370293,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.492719,
+-0.405042,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.49272,
+-0.405197,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492748,
+-0.37026,
+"Citrus aurantium",
+"Naranjo amargo",
+"Arquitecto Rodríguez C -Padre Viñas C"
+],
+[
+39.49275,
+-0.40476,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492763,
+-0.404842,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492764,
+-0.404922,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492768,
+-0.405043,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492815,
+-0.40499,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492821,
+-0.404811,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492869,
+-0.404846,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Jardin De Polifilo"
+],
+[
+39.492885,
+-0.369126,
+"Citrus aurantium",
+"Naranjo amargo",
+"Duque De Mandas C (Ermita San Jerónimo)"
+],
+[
+39.492939,
+-0.369192,
+"Citrus aurantium",
+"Naranjo amargo",
+"Duque De Mandas C (Ermita San Jerónimo)"
+],
+[
+39.49305,
+-0.369316,
+"Citrus limon",
+"Limonero",
+"Duque De Mandas C (Ermita San Jerónimo)"
+],
+[
+39.494067,
+-0.372638,
+"Citrus aurantium",
+"Naranjo amargo",
+"Constitució"
+],
+[
+39.494119,
+-0.372587,
+"Citrus aurantium",
+"Naranjo amargo",
+"Constitució"
+],
+[
+39.495603,
+-0.385662,
+"Citrus aurantium",
+"Naranjo amargo",
+"José M Gimenez Fayos (Historiador I Públic) Pl Y Adyacentes"
+],
+[
+39.496734,
+-0.386014,
+"Citrus aurantium",
+"Naranjo amargo",
+"José M Gimenez Fayos (Historiador I Públic) Pl Y Adyacentes"
+],
+[
+39.497019,
+-0.375737,
+"Citrus aurantium",
+"Naranjo amargo",
+"San Jerónimo Pl"
+],
+[
+39.497058,
+-0.375756,
+"Citrus aurantium",
+"Naranjo amargo",
+"San Jerónimo Pl"
+],
+[
+39.497087,
+-0.397997,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.497437,
+-0.37346,
+"Citrus aurantium",
+"Naranjo amargo",
+"Músico Espi Pl"
+],
+[
+39.497484,
+-0.373443,
+"Citrus aurantium",
+"Naranjo amargo",
+"Músico Espi Pl"
+],
+[
+39.497513,
+-0.375045,
+"Citrus aurantium",
+"Naranjo amargo",
+"Llibrer Esclapés"
+],
+[
+39.497522,
+-0.37343,
+"Citrus aurantium",
+"Naranjo amargo",
+"Músico Espi Pl"
+],
+[
+39.497555,
+-0.373412,
+"Citrus aurantium",
+"Naranjo amargo",
+"Músico Espi Pl"
+],
+[
+39.49783,
+-0.370672,
+"Citrus aurantium",
+"Naranjo amargo",
+"Ronda Norte (Ii) (Hermanos Machado Av)"
+],
+[
+39.497861,
+-0.370767,
+"Citrus aurantium",
+"Naranjo amargo",
+"Ronda Norte (Ii) (Hermanos Machado Av)"
+],
+[
+39.497872,
+-0.380317,
+"Citrus aurantium",
+"Naranjo amargo",
+"María Teresa Oller I Benlloch (Musicóloga) C - Río Bidasoa C"
+],
+[
+39.497892,
+-0.370871,
+"Citrus aurantium",
+"Naranjo amargo",
+"Ronda Norte (Ii) (Hermanos Machado Av)"
+],
+[
+39.497924,
+-0.37097,
+"Citrus aurantium",
+"Naranjo amargo",
+"Ronda Norte (Ii) (Hermanos Machado Av)"
+],
+[
+39.497946,
+-0.376084,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.497978,
+-0.376099,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.498036,
+-0.37607,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.498108,
+-0.393141,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498118,
+-0.376104,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.498147,
+-0.393078,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498172,
+-0.376125,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.498179,
+-0.375384,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498181,
+-0.393026,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498232,
+-0.375599,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498256,
+-0.375424,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.49827,
+-0.375375,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.49828,
+-0.375493,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498291,
+-0.396827,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.498291,
+-0.375632,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498292,
+-0.376224,
+"Citrus aurantium",
+"Naranjo amargo",
+"Sant Doménec Savio"
+],
+[
+39.49831,
+-0.392155,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498311,
+-0.392817,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498322,
+-0.396864,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.498328,
+-0.39683,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.498333,
+-0.39277,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498335,
+-0.392181,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498335,
+-0.375511,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498375,
+-0.375309,
+"Citrus aurantium",
+"Naranjo amargo",
+"Mont Carmel"
+],
+[
+39.498387,
+-0.37564,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498391,
+-0.392238,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498393,
+-0.375536,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498429,
+-0.375328,
+"Citrus aurantium",
+"Naranjo amargo",
+"Mont Carmel"
+],
+[
+39.498471,
+-0.39231,
+"Citrus aurantium",
+"Naranjo amargo",
+"Luis Martí Alegre Pl"
+],
+[
+39.498478,
+-0.375355,
+"Citrus aurantium",
+"Naranjo amargo",
+"Mont Carmel"
+],
+[
+39.498479,
+-0.375568,
+"Citrus aurantium",
+"Naranjo amargo",
+"Rioja"
+],
+[
+39.498489,
+-0.397264,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498515,
+-0.397346,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498525,
+-0.375375,
+"Citrus aurantium",
+"Naranjo amargo",
+"Mont Carmel"
+],
+[
+39.498646,
+-0.397545,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498655,
+-0.397194,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498668,
+-0.39768,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498683,
+-0.397264,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498875,
+-0.397256,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498878,
+-0.397446,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498903,
+-0.397091,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498913,
+-0.39758,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.49893,
+-0.39748,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.498939,
+-0.39723,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498957,
+-0.397295,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498963,
+-0.397137,
+"Citrus aurantium",
+"Naranjo amargo",
+"Parque De Benicalap"
+],
+[
+39.498979,
+-0.397398,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+],
+[
+39.499021,
+-0.397376,
+"Citrus sinensis",
+"Naranjo dulce/Naranjo de la China",
+"Parque De Benicalap"
+]
+]
+}

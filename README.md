@@ -4,8 +4,8 @@ A small, fast map of the citrus trees in Valencia's streets and parks: https://v
 
 - `site/` is the whole page; any static host can serve it.
 - `build_data.py` rebuilds `site/trees.js` from the city inventory (Python 3, no dependencies).
-- `older_citrus.json` holds citrus trees, mostly in parks, from an earlier release of the city inventory. It does not update; the build drops an entry once the current inventory has anything at its spot.
+- `older_citrus.json` and `valenciaverde_citrus.json` hold citrus trees, mostly in parks, from earlier releases of the city inventory. They do not update; the build drops an entry once the current inventory has anything at its spot.
 - `.github/workflows/daily-sync.yml` runs it once a day and publishes the result.
 
-Trees: [Ajuntament de València](https://opendata.vlci.valencia.es/dataset/arbratge-arbolado), CC BY 4.0, citrus only, with duplicates removed. Older release as processed by [Universitat de València](https://www.uv.es/dataenhance/datasets/2526020016.html).
+Trees: [Ajuntament de València](https://opendata.vlci.valencia.es/dataset/arbratge-arbolado), CC BY 4.0, citrus only, with duplicates removed. Older release as processed by [Universitat de València](https://www.uv.es/dataenhance/datasets/2526020016.html) and as shown on [valenciaverde.es](https://www.valenciaverde.es/arbolado/mapa-del-arbolado).
 Background map: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map library: [Leaflet](https://leafletjs.com).

@@ -30,7 +30,7 @@ html,body,#map{height:100%;margin:0}
 <script>
 const map = L.map('map', {maxZoom: 19, minZoom: 11}).setView([39.469, -0.376], 14);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, citrus only, duplicates removed; older park trees via <a href="https://www.uv.es/dataenhance/datasets/2526020016.html">Universitat de València</a>'
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors | Trees: <a href="https://opendata.vlci.valencia.es/dataset/arbratge-arbolado">Ajuntament de València</a>, CC BY 4.0, citrus only, duplicates removed; older park trees via <a href="https://www.uv.es/dataenhance/datasets/2526020016.html">Universitat de València</a> and <a href="https://www.valenciaverde.es">valenciaverde.es</a>'
 }).addTo(map);
 const key = L.control({position: 'topright'});
 key.onAdd = () => { key.el = L.DomUtil.create('div', 'key'); key.el.textContent = 'Loading trees…'; return key.el; };
@@ -144,9 +144,12 @@ async function showTrees(b64) {
       line('div', d.streets[street[i]]);
       if (older[i]) {
         const from = box.appendChild(document.createElement('div')), a = document.createElement('a');
-        from.className = 'from'; a.textContent = 'Universitat de València'; a.target = '_blank'; a.rel = 'noopener';
-        a.href = 'https://www.uv.es/dataenhance/datasets/2526020016.html';
-        from.append('Older city data, published April 2026 by ', a, '. Not in the current inventory.');
+        const [text, name, link] = older[i] === 1
+          ? ['Older city data, published April 2026 by ', 'Universitat de València', 'https://www.uv.es/dataenhance/datasets/2526020016.html']
+          : ['Older city data, collected January 2027 from ', 'valenciaverde.es', 'https://www.valenciaverde.es/arbolado/mapa-del-arbolado'];
+        from.className = 'from'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener';
+        a.href = link;
+        from.append(text, a, '. Not in the current inventory.');
       }
       return box;
     };
@@ -194,7 +197,7 @@ async function showTrees(b64) {
   }
 }
 </script>
-<script src="trees.js?v=9dd1f24dc3" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
+<script src="trees.js?v=84f9539560" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
 <script src="checked.js" async></script>
 </body>
 </html>
