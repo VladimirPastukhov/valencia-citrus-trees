@@ -1,5 +1,5 @@
 """Refresh site/trees.js with the citrus trees in Valencia's open tree inventory (CC BY 4.0). Run: python3 build_data.py"""
-import base64, collections, concurrent.futures, datetime, gzip, json, math, os, pathlib, re, sys, time, urllib.parse, urllib.request
+import base64, collections, concurrent.futures, datetime, gzip, hashlib, json, math, os, pathlib, re, sys, time, urllib.parse, urllib.request
 
 API = 'https://geoportal.valencia.es/server/rest/services/OPENDATA/MedioAmbiente/MapServer/151/query?'
 SCALE = 200_000  # 0.000005 degrees, about half a metre
@@ -85,6 +85,11 @@ if len(trees) < before * .9 and '--force' not in sys.argv:
 text = 'showTrees("' + base64.b64encode(packed).decode() + '")'
 changed = not out.exists() or out.read_text() != text
 if changed: write(out, text)
+# The address changes with the data, so browsers never pair a new page with old cached trees.
+page_file = site / 'index.html'
+html = page_file.read_text()
+stamped = re.sub(r'trees\.js(\?v=\w+)?"', f'trees.js?v={hashlib.sha256(text.encode()).hexdigest()[:10]}"', html)
+if stamped != html: write(page_file, stamped)
 today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 write(site / 'checked.js', f'showChecked("{today}")')
 print(f'{total} rows, {len(unique)} distinct, {len(trees)} citrus trees (was {before}), {len(species)} species, '
