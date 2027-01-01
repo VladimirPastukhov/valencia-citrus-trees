@@ -1,1 +1,1 @@
-showChecked("2026-12-31")
+showChecked("2027-01-01")
