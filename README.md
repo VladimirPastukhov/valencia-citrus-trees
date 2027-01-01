@@ -1,6 +1,6 @@
 # Citrus Trees of Valencia
 
-A small, fast map of the citrus trees in Valencia's streets and parks: https://vladimirpastukhov.github.io/valencia-trees/
+A small, fast map of the citrus trees in Valencia's streets and parks: https://vladimirpastukhov.github.io/valencia-citrus-trees/
 
 - `site/` is the whole page; any static host can serve it.
 - `build_data.py` rebuilds `site/trees.js` from the city inventory (Python 3, no dependencies).
