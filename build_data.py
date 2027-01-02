@@ -5,7 +5,7 @@ API = 'https://geoportal.valencia.es/server/rest/services/OPENDATA/MedioAmbiente
 SCALE = 200_000  # 0.000005 degrees, about half a metre
 CITRUS = ('citrus ', 'fortunella ')  # botanical names; Fortunella is kumquat
 HEIGHTS = ['', '0–4 m', '4–8 m', '8–12 m', 'over 12 m']
-REACH = ['', 'likely', 'maybe', 'unlikely']  # can someone standing under the tree pick its fruit
+REACH = ['', 'yes, probably', 'some of it', 'no, too high']  # can someone standing under the tree pick its fruit
 
 def query(**params):
     url = API + urllib.parse.urlencode({'where': '1=1', 'f': 'json', **params})
