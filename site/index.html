@@ -234,7 +234,7 @@ async function showTrees(b64) {
     const switches = (title, options, image) => {
       const set = filter.appendChild(document.createElement('fieldset'));
       set.appendChild(document.createElement('legend')).textContent = title;
-      if (image) Object.assign(set.appendChild(document.createElement('img')), {src: image + '?v=3', alt: '', width: 78, height: 62});
+      if (image) Object.assign(set.appendChild(document.createElement('img')), {src: image + '?v=4', alt: '', width: 78, height: 62});
       for (const o of options) {
         const row = set.appendChild(document.createElement('label')), box = document.createElement('input');
         box.type = 'checkbox'; box.checked = o.on;
