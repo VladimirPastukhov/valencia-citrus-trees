@@ -7,7 +7,7 @@
 <circle cx="46" cy="40" r="19" fill="#ff8c00"/>
 <path d="M36 31q-5 5-4 11" stroke="#ffc873" stroke-width="3.4" fill="none"/>
 <path d="M68 27Q80 27 86 40L97 60 79 74 67 63Q62 58 64 50z" fill="#e9b48c" stroke="#9c6340" stroke-width="1.5"/>
-<g fill="none" stroke="#9c6340" stroke-width="10"><path d="M70 55Q62 51 53 54"/><path d="M71 48Q61 42 49 46"/><path d="M71 40Q61 33 48 37"/><path d="M69 32Q60 25 50 28"/></g>
-<g fill="none" stroke="#e9b48c" stroke-width="7.4"><path d="M74 56Q62 51 53 54"/><path d="M75 49Q61 42 49 46"/><path d="M75 41Q61 33 48 37"/><path d="M73 33Q60 25 50 28"/></g>
+<g fill="none" stroke="#9c6340" stroke-width="11.6"><path d="M70 54Q62 49 52 52"/><path d="M71 44Q61 38 48 42"/><path d="M70 34Q61 27 50 31"/></g>
+<g fill="none" stroke="#e9b48c" stroke-width="9"><path d="M74 55Q62 49 52 52"/><path d="M75 45Q61 38 48 42"/><path d="M74 35Q61 27 50 31"/></g>
 <path d="M99 57 76 75 86 90H112V76z" fill="#3f6fb0" stroke="#2f5588" stroke-width="1.5"/></g>
 </svg>
