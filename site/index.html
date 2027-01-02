@@ -12,7 +12,10 @@ html,body,#map{height:100%;margin:0}
 #map{font:14px/1.4 system-ui,sans-serif}
 .key{max-width:210px;background:#fff;color:#2b2a27;padding:8px 11px;border-radius:6px;box-shadow:0 1px 4px #0004}
 .key summary{cursor:pointer;font-weight:600}
+.key details[open]{max-height:calc(100vh - 90px);overflow-y:auto}
 .key details[open] summary{margin-bottom:5px}
+.key fieldset{border:0;margin:0 0 7px;padding:0}
+.key legend{padding:0;font-size:12px;color:#5b5750}
 .key label{display:flex;align-items:center;gap:7px;padding:2px 0;cursor:pointer}
 .key input{margin:0;accent-color:#2f6b3a}
 .key i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 2px #3c7f46}
@@ -125,9 +128,10 @@ async function showTrees(b64) {
       const {x, y} = map.project([lat[i] / d.scale, lon[i] / d.scale], 0);
       return {x, y, n: 1, tree: i, x0: x, x1: x, y0: y, y1: y};
     });
+    const tall = d.heights.map(name => ({name: name ? name[0].toUpperCase() + name.slice(1) : 'Unknown', on: true}));
     let levels;
     const group = () => {
-    levels = {[SINGLE_ZOOM]: all.filter(t => KINDS[sorts[kind[t.tree]]].on)};
+    levels = {[SINGLE_ZOOM]: all.filter(t => KINDS[sorts[kind[t.tree]]].on && tall[height[t.tree]].on)};
     for (let z = SINGLE_ZOOM - 1; z >= map.getMinZoom(); z--) {
       const size = GROUP_PX / 2 ** z, cells = new Map(), out = [], used = new Set();
       const cellKey = (cx, cy) => cx * 1e7 + cy;
@@ -204,23 +208,39 @@ async function showTrees(b64) {
     map.on('moveend', draw);
     draw();
 
-    const counts = KINDS.map(() => 0), total = document.createElement('span');
+    const total = document.createElement('span');
     const filter = document.createElement('details'), head = filter.appendChild(document.createElement('summary'));
-    for (let i = 0; i < d.n; i++) counts[sorts[kind[i]]]++;
-    const say = () => { total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees'; };
     key.el.textContent = '';
     head.append('Filter', total);
     key.el.append(filter);
     total.setAttribute('role', 'status');
-    KINDS.forEach((k, i) => {
-      if (!counts[i]) return;
-      const row = filter.appendChild(document.createElement('label')), box = document.createElement('input'), dot = document.createElement('i');
-      box.type = 'checkbox'; box.checked = !!k.on; dot.style.background = k.color;
-      const number = document.createElement('span');
-      number.textContent = counts[i].toLocaleString('en');
-      row.append(box, dot, k.name, number);
-      box.onchange = () => { k.on = box.checked; group(); shownZoom = null; draw(); say(); };
-    });
+    const say = () => {
+      // Each number is what its switch brings in, given the choices in the other group.
+      for (const o of [...KINDS, ...tall]) o.count = 0;
+      for (let i = 0; i < d.n; i++) {
+        const k = KINDS[sorts[kind[i]]], h = tall[height[i]];
+        if (h.on) k.count++;
+        if (k.on) h.count++;
+      }
+      for (const o of [...KINDS, ...tall]) if (o.number) o.number.textContent = o.count.toLocaleString('en');
+      total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees';
+    };
+    const switches = (title, options) => {
+      const set = filter.appendChild(document.createElement('fieldset'));
+      set.appendChild(document.createElement('legend')).textContent = title;
+      for (const o of options) {
+        const row = set.appendChild(document.createElement('label')), box = document.createElement('input');
+        box.type = 'checkbox'; box.checked = o.on;
+        row.append(box);
+        if (o.color) row.appendChild(document.createElement('i')).style.background = o.color;
+        o.number = document.createElement('span');
+        row.append(o.name, o.number);
+        box.onchange = () => { o.on = box.checked; group(); shownZoom = null; draw(); say(); };
+      }
+    };
+    say();
+    switches('Type', KINDS.filter(k => k.count));
+    switches('Height', [...tall.slice(1), tall[0]].filter(h => h.count));  // unknown last
     say();
     L.DomEvent.disableClickPropagation(key.el);
     filter.append(checked);
