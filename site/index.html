@@ -16,7 +16,7 @@ html,body,#map{height:100%;margin:0}
 .key details[open] summary{margin-bottom:5px}
 .key fieldset{border:0;margin:0 0 7px;padding:0}
 .key legend{padding:0;font-size:12px;color:#5b5750}
-.key img{display:block;width:96px;height:auto;margin:4px auto 2px}
+.key img{display:block;width:78px;height:auto;margin:4px auto 2px}
 .key label{display:flex;align-items:center;gap:7px;padding:2px 0;cursor:pointer}
 .key input{margin:0;accent-color:#2f6b3a}
 .key i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 2px #3c7f46}
@@ -234,7 +234,7 @@ async function showTrees(b64) {
     const switches = (title, options, image) => {
       const set = filter.appendChild(document.createElement('fieldset'));
       set.appendChild(document.createElement('legend')).textContent = title;
-      if (image) Object.assign(set.appendChild(document.createElement('img')), {src: image, alt: '', width: 96, height: 74});
+      if (image) Object.assign(set.appendChild(document.createElement('img')), {src: image + '?v=2', alt: '', width: 78, height: 62});
       for (const o of options) {
         const row = set.appendChild(document.createElement('label')), box = document.createElement('input');
         box.type = 'checkbox'; box.checked = o.on;
@@ -246,8 +246,8 @@ async function showTrees(b64) {
       }
     };
     say();
-    switches('Type', KINDS.filter(k => k.count));
     switches('Can you reach the fruit?', [...picking.slice(1), picking[0]].filter(o => o.count), 'reach.svg');  // unknown last
+    switches('Type', KINDS.filter(k => k.count));
     say();
     L.DomEvent.disableClickPropagation(key.el);
     filter.append(checked);
