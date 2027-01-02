@@ -5,6 +5,7 @@ API = 'https://geoportal.valencia.es/server/rest/services/OPENDATA/MedioAmbiente
 SCALE = 200_000  # 0.000005 degrees, about half a metre
 CITRUS = ('citrus ', 'fortunella ')  # botanical names; Fortunella is kumquat
 HEIGHTS = ['', '0–4 m', '4–8 m', '8–12 m', 'over 12 m']
+REACH = ['', 'likely', 'maybe', 'unlikely']  # can someone standing under the tree pick its fruit
 
 def query(**params):
     url = API + urllib.parse.urlencode({'where': '1=1', 'f': 'json', **params})
@@ -18,7 +19,7 @@ def query(**params):
             time.sleep(2)
 
 def page(offset):
-    return query(outFields='objectid,idarbol,nom_botanico,nom_comu_c,lugar,altura', outSR=4326,
+    return query(outFields='objectid,idarbol,nom_botanico,nom_comu_c,lugar,altura,cruz', outSR=4326,
                  orderByFields='objectid', resultOffset=offset, resultRecordCount=2000)['features']
 
 def clean(s): return re.sub(r'\s+', ' ', s or '').strip()
@@ -26,6 +27,11 @@ def height(s):
     s = clean(s)
     if s.startswith('>'): return 4
     return {'0': 1, '4': 2, '8': 3}.get(s[:1], 0)
+def reach(tall, fork):  # an estimate; fork is the height band where the branches start, '<2.5', '2.5/4' or '>4'
+    fork = clean(fork).replace(',', '.')
+    if fork.startswith(('>', '2.5')): return 3
+    if not tall or not fork.startswith(('<', '0 -')): return 0
+    return 1 if tall == 1 else 2  # low branches: a small tree carries most fruit low, a tall one only some
 def zigzag(values):
     out, prev = bytearray(), 0
     for v in values:
@@ -53,7 +59,7 @@ for f in unique.values():
     name = clean(a['nom_botanico'])
     if not name.lower().startswith(CITRUS): continue
     common[name][clean(a['nom_comu_c'])] += 1
-    trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura']), 0))
+    trees.append((g['y'], g['x'], name, clean(a['lugar']), height(a['altura']), 0, reach(height(a['altura']), a['cruz'])))
 current = len(trees)
 
 # The city's feed leaves out most parks and gardens. These files are fixed lists from earlier
@@ -72,7 +78,7 @@ for origin, (lat, lon, name, usual, place) in [(n, t) for n, file in enumerate(S
     if any(math.dist((y, x), s[:2]) <= s[2] for i in (-1, 0, 1) for j in (-1, 0, 1)
            for s in spots.get((int(y // 5) + i, int(x // 5) + j), ())): continue
     common[name][usual] += 1
-    trees.append((lat, lon, name, place, 0, origin))
+    trees.append((lat, lon, name, place, 0, origin, 0))
 trees.sort(key=lambda t: (cell(t[0], t[1]), t[3], t[0]))
 species = sorted(common, key=lambda n: -sum(common[n].values()))
 streets = list(dict.fromkeys(t[3] for t in trees))
@@ -80,8 +86,8 @@ si, ti = {n: i for i, n in enumerate(species)}, {n: i for i, n in enumerate(stre
 body = b''.join(map(bytes, [
     zigzag(round(t[0] * SCALE) for t in trees), zigzag(round(t[1] * SCALE) for t in trees),
     zigzag(si[t[2]] for t in trees), zigzag(ti[t[3]] for t in trees), bytearray(t[4] for t in trees),
-    bytearray(t[5] for t in trees)]))
-head = json.dumps({'n': len(trees), 'current': current, 'scale': SCALE, 'heights': HEIGHTS, 'streets': streets,
+    bytearray(t[5] for t in trees), bytearray(t[6] for t in trees)]))
+head = json.dumps({'n': len(trees), 'current': current, 'scale': SCALE, 'heights': HEIGHTS, 'reach': REACH, 'streets': streets,
     'species': [[n, common[n].most_common(1)[0][0]] for n in species]},
     ensure_ascii=False, separators=(',', ':')).encode()
 packed = gzip.compress(len(head).to_bytes(4, 'little') + head + body, 9, mtime=0)

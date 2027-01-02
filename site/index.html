@@ -120,7 +120,7 @@ async function showTrees(b64) {
       }
       return out;
     };
-    const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n), older = buf.subarray(p + d.n, p + 2 * d.n);
+    const lat = column(), lon = column(), kind = column(), street = column(), height = buf.subarray(p, p + d.n), older = buf.subarray(p + d.n, p + 2 * d.n), reach = buf.subarray(p + 2 * d.n, p + 3 * d.n);
 
     // x, y are pixels at zoom 0. Each zoom level is grouped from the one below it.
     const sorts = d.species.map(([latin]) => kindOf(latin));
@@ -128,10 +128,11 @@ async function showTrees(b64) {
       const {x, y} = map.project([lat[i] / d.scale, lon[i] / d.scale], 0);
       return {x, y, n: 1, tree: i, x0: x, x1: x, y0: y, y1: y};
     });
-    const tall = d.heights.map(name => ({name: name ? name[0].toUpperCase() + name.slice(1) : 'Unknown', on: true}));
+    const options = names => names.map(name => ({name: name ? name[0].toUpperCase() + name.slice(1) : 'Unknown', on: true}));
+    const tall = options(d.heights), picking = options(d.reach);
     let levels;
     const group = () => {
-    levels = {[SINGLE_ZOOM]: all.filter(t => KINDS[sorts[kind[t.tree]]].on && tall[height[t.tree]].on)};
+    levels = {[SINGLE_ZOOM]: all.filter(t => KINDS[sorts[kind[t.tree]]].on && tall[height[t.tree]].on && picking[reach[t.tree]].on)};
     for (let z = SINGLE_ZOOM - 1; z >= map.getMinZoom(); z--) {
       const size = GROUP_PX / 2 ** z, cells = new Map(), out = [], used = new Set();
       const cellKey = (cx, cy) => cx * 1e7 + cy;
@@ -164,6 +165,10 @@ async function showTrees(b64) {
       if (name && latin !== name) { box.appendChild(document.createElement('br')); line('em', latin); }
       line('div', d.heights[height[i]]);
       line('div', d.streets[street[i]]);
+      if (reach[i]) {
+        line('div', 'Fruit within reach: ' + d.reach[reach[i]]);
+        box.lastChild.title = 'Estimated from the tree\u2019s height and where its branches start';
+      }
       if (older[i]) {
         const from = box.appendChild(document.createElement('div')), a = document.createElement('a');
         const [text, name, link] = older[i] === 1
@@ -215,14 +220,15 @@ async function showTrees(b64) {
     key.el.append(filter);
     total.setAttribute('role', 'status');
     const say = () => {
-      // Each number is what its switch brings in, given the choices in the other group.
-      for (const o of [...KINDS, ...tall]) o.count = 0;
+      // Each number is what its switch brings in, given the choices in the other groups.
+      for (const o of [...KINDS, ...tall, ...picking]) o.count = 0;
       for (let i = 0; i < d.n; i++) {
-        const k = KINDS[sorts[kind[i]]], h = tall[height[i]];
-        if (h.on) k.count++;
-        if (k.on) h.count++;
+        const k = KINDS[sorts[kind[i]]], h = tall[height[i]], r = picking[reach[i]];
+        if (h.on && r.on) k.count++;
+        if (k.on && r.on) h.count++;
+        if (k.on && h.on) r.count++;
       }
-      for (const o of [...KINDS, ...tall]) if (o.number) o.number.textContent = o.count.toLocaleString('en');
+      for (const o of [...KINDS, ...tall, ...picking]) if (o.number) o.number.textContent = o.count.toLocaleString('en');
       total.textContent = levels[SINGLE_ZOOM].length.toLocaleString('en') + ' trees';
     };
     const switches = (title, options) => {
@@ -240,7 +246,9 @@ async function showTrees(b64) {
     };
     say();
     switches('Type', KINDS.filter(k => k.count));
-    switches('Height', [...tall.slice(1), tall[0]].filter(h => h.count));  // unknown last
+    const unknownLast = list => [...list.slice(1), list[0]].filter(o => o.count);
+    switches('Height', unknownLast(tall));
+    switches('Fruit within reach (estimate)', unknownLast(picking));
     say();
     L.DomEvent.disableClickPropagation(key.el);
     filter.append(checked);
@@ -252,7 +260,7 @@ async function showTrees(b64) {
   }
 }
 </script>
-<script src="trees.js?v=84f9539560" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
+<script src="trees.js?v=fe13dc4d06" async onerror="key.el.textContent='The trees could not be loaded.'"></script>
 <script src="checked.js" async></script>
 </body>
 </html>
